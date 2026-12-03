@@ -1,13 +1,16 @@
 # AI Research Gallery
 
-Self-contained HTML research pages, explainers and visualizations I produce with AI every day — the ones general enough to be useful to other people.
-Each page was generated from my own reading, notes and data analysis with Claude Code / Codex, then reviewed and stripped of anything personal before publishing.
+A library of static HTML research reports, explainers, and visualizations made with AI from reading, notes, and data analysis.
 
-用 AI 每天做出来的研究页、讲解页和可视化，这里只放对一般读者也有用、不含个人信息的那部分。
+这里收藏用 AI 辅助整理的 HTML 研究报告、讲解页和可视化，按主题浏览，不需要安装应用。
 
-**Browse online:** https://shengdabai.github.io/AI-Research-Gallery/ (GitHub Pages)
+## Start here / 从这里开始
 
-**166 pages** across 9 categories. Rating ★ = how reusable the page is for someone who is not me (3–5).
+- **Browse online / 在线浏览：**[Open the gallery on GitHub Pages / 打开在线目录](https://shengdabai.github.io/AI-Research-Gallery/)。
+- **One report to try / 推荐第一篇：** [Prompt、Context、Harness 与 Loop](https://shengdabai.github.io/AI-Research-Gallery/ai-tools-workflows/20260612-prompt-context-harness-loop.html)。
+- **Open locally / 本地阅读：** Download the full repository with **Code → Download ZIP**, unzip it, then open [`index.html`](index.html) in your browser. Keep the folders together. No build or server is needed. 下载并解压整个仓库，在浏览器打开 `index.html`；不要拆散目录。部分报告的图表、字体或代码高亮需要联网。 Some reports load charts, fonts, or syntax highlighting from the internet.
+
+**166 reports / 166 份报告，9 个分类。** Stars (3–5) indicate estimated usefulness to other readers, not independent review. 星级表示作者估计的参考价值，不代表独立审核。
 
 ## AI Industry & Models / AI 行业与模型研究
 

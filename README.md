@@ -12,6 +12,34 @@ A library of static HTML research reports, explainers, and visualizations made w
 
 **166 reports / 166 份报告，9 个分类。** Stars (3–5) indicate estimated usefulness to other readers, not independent review. 星级表示作者估计的参考价值，不代表独立审核。
 
+## Quickstart & Local Preview / 快速开始与本地预览
+
+Clone the repository and open [`index.html`](index.html) directly, or serve it with Python's built-in static server:
+
+```bash
+git clone https://github.com/shengdabai/AI-Research-Gallery.git
+cd AI-Research-Gallery
+python3 -m http.server 8000
+```
+
+Then open <http://127.0.0.1:8000/> in your browser. No package installation or build step is required.
+
+## Directory Structure / 目录结构
+
+| Path | Reports | Topic / 主题 |
+| --- | :---: | --- |
+| [`index.html`](index.html) | — | Static gallery entry page / 静态目录首页 |
+| [`ai-industry-models/`](ai-industry-models/) | 47 | AI Industry & Models / AI 行业与模型研究 |
+| [`ai-tools-workflows/`](ai-tools-workflows/) | 30 | AI Tools & Workflows / AI 工具与工作流 |
+| [`solo-business/`](solo-business/) | 25 | One-Person Business / 一人公司与商业模式 |
+| [`opportunities-products/`](opportunities-products/) | 20 | Opportunities & Product Evaluation / 创业机会与产品评估 |
+| [`learning-thinking/`](learning-thinking/) | 15 | Learning & Thinking / 学习思维与成长 |
+| [`content-marketing/`](content-marketing/) | 12 | Content & Marketing / 自媒体与营销获客 |
+| [`education-chinese/`](education-chinese/) | 8 | Education & Chinese Learning / 教育与中文服务 |
+| [`enterprise-ai/`](enterprise-ai/) | 6 | Enterprise AI & FDE / 企业 AI 与 FDE |
+| [`society-humanities/`](society-humanities/) | 3 | Society & Humanities / 社会人文与其他 |
+| [`.nojekyll`](.nojekyll) | — | GitHub Pages static publishing marker / GitHub Pages 静态发布标记 |
+
 ## AI Industry & Models / AI 行业与模型研究
 
 | Date | Page | ★ |
@@ -226,3 +254,7 @@ A library of static HTML research reports, explainers, and visualizations made w
 ---
 
 Built in public by [@shengdabai](https://github.com/shengdabai). Pages are static and self-contained; open any file directly in a browser.
+
+## License / 许可
+
+This repository is licensed under the [MIT License](LICENSE).

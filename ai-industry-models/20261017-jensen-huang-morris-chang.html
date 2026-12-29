@@ -20,7 +20,17 @@ header{background:var(--hero);color:var(--hero-ink);padding-block:var(--s8)}.her
 /* RESPONSIVE: compact=760px, single declared threshold */
 @media(max-width:760px){.wrap{padding-inline:var(--s5)}header{padding-block:var(--s7)}.hero-grid,.section-head,.finance,.two-col,.claim-grid,.checks,.sources{grid-template-columns:1fr;gap:var(--s5)}.hero-grid{gap:var(--s6)}header .eyebrow{margin-bottom:var(--s5)}header .lead{margin-top:var(--s5)}.hero-evidence{display:grid;grid-template-columns:1fr 1fr;gap:var(--s4)}.hero-evidence p{margin-bottom:0}.hero-evidence b{font-size:var(--fs-h2)}section{padding-block:var(--s7)}.nav-inner{gap:var(--s2) var(--s5)}.event{grid-template-columns:var(--line-col) 1fr;gap:var(--s3) var(--s4)}.event>div:last-child{grid-column:2}.event.year-head{display:none}.flow{grid-template-columns:1fr 1fr;gap:var(--s6) var(--s4)}.claim-grid{gap:0}.finance{padding:var(--s5)}.quote{padding-block:var(--s5)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-</style></head><body><a class="skip" href="#main">跳到正文</a>
+</style>
+  <!-- gallery:seo:start -->
+  <link rel="canonical" href="https://shengdabai.github.io/AI-Research-Gallery/ai-industry-models/20261017-jensen-huang-morris-chang.html">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI Research Gallery">
+  <meta property="og:title" content="黄仁勋与张忠谋｜近三十年合作的事实与方法">
+  <meta property="og:description" content="核对 Lex Fridman 台湾行视频与 NVIDIA、台积电公开记录，区分当事人回忆、历史记录和合作建议。">
+  <meta property="og:url" content="https://shengdabai.github.io/AI-Research-Gallery/ai-industry-models/20261017-jensen-huang-morris-chang.html">
+  <!-- gallery:seo:end -->
+</head><body><a class="skip" href="#main">跳到正文</a>
 <header><div class="wrap hero-grid"><div><div class="eyebrow">商业人物研究 / 事实核查 / 合作方法</div><h1>一通回电之后，<br>如何合作<span>几十年</span>？</h1><p class="lead">黄仁勋与张忠谋：保留故事的人情味，也把传奇叙事还原成能检查的合作行为。</p><div class="meta">研究日期 2026.10.17 · 基于所供文稿与公开来源 · 约 10 分钟阅读</div></div><div class="hero-evidence"><div><b>1996 / 1998</b><strong>早期接触与正式合作，分开记</strong><p>前者来自访谈背景，后者见企业公开记录。</p></div><div><b>394 亿</b><strong>1996 年台积电净营收，币种为新台币</strong><p>“3 亿美元公司”没有明确指标，不能替代营收。<a href="#s6">财务原文 ↘</a></p></div></div></div></header>
 <nav aria-label="页内导航"><div class="wrap nav-inner"><a href="#conclusion">先看结论</a><a href="#history">双轨时间线</a><a href="#audit">原稿核查</a><a href="#mechanism">合作机制</a><a href="#limits">反证与边界</a><a href="#tool">合作准备清单</a><a href="#sources">来源</a></div></nav>
 <main id="main" class="wrap">
@@ -56,4 +66,34 @@ for(const button of filterButtons)button.addEventListener('click',()=>{const mod
 const form=document.getElementById('check-form');const outcome=document.getElementById('outcome');
 form.addEventListener('submit',event=>{event.preventDefault();const missing=[];for(const box of form.querySelectorAll('.check')){const title=box.querySelector('label span').textContent;const checked=box.querySelector('input').checked;const text=box.querySelector('textarea').value.trim();if(!text)missing.push(title+'：尚未填写证据或待确认事项。');else if(!checked)missing.push(title+'：已有记录，仍待核对。');}outcome.replaceChildren();const p=document.createElement('p');p.textContent=missing.length?'以下项目需要补充或核对：':'六项均已填写并自报核对。请保存实际证据，再决定是否扩大合作；这不等于对方通过信用审查。';outcome.append(p);if(missing.length){const ul=document.createElement('ul');for(const item of missing){const li=document.createElement('li');li.textContent=item;ul.append(li);}outcome.append(ul);}});
 form.addEventListener('reset',()=>{outcome.textContent='已清空本页输入。尚未检查，不会生成信用分或收益预测。';});
-</script></body></html>
+</script>
+<!-- gallery:nav:start -->
+<style id="arg-gallery-bar-style">
+.arg-gallery-bar{box-sizing:border-box;width:100%;margin:32px 0 0;padding:14px 20px;border-top:1px solid rgba(128,128,128,.24);background:rgba(128,128,128,.07);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;font-size:13px;line-height:1.5;position:relative;z-index:200}
+.arg-gallery-bar-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
+.arg-gallery-bar-links{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.arg-gallery-bar a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px;opacity:.88}
+.arg-gallery-bar a:hover{opacity:1}
+.arg-gallery-bar a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.arg-gallery-bar-home{font-weight:600}
+.arg-gallery-bar-sep{opacity:.45}
+@media print{.arg-gallery-bar{display:none}}
+</style>
+<nav class="arg-gallery-bar" aria-label="AI Research Gallery 导航">
+  <div class="arg-gallery-bar-inner">
+    <div class="arg-gallery-bar-links">
+      <a class="arg-gallery-bar-home" href="../index.html">← 返回 AI Research Gallery 目录</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../index.html?cat=ai-industry-models">分类：AI 行业与模型研究</a>
+    </div>
+    <div class="arg-gallery-bar-links">
+      <a href="https://zturnsgo.com" target="_blank" rel="noopener noreferrer">zturnsgo.com</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="https://github.com/shengdabai/Agent-Toolforge" target="_blank" rel="noopener noreferrer">Agent-Toolforge</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../feed.xml">RSS</a>
+    </div>
+  </div>
+</nav>
+<!-- gallery:nav:end -->
+</body></html>

@@ -22,6 +22,16 @@
 @media(max-width:1100px){.timeline{grid-template-columns:repeat(4,1fr)}.time-block{min-height:var(--min-time-mid)}}@media(max-width:740px){.wrap{width:calc(100% - var(--s5)*2)}.section{padding:var(--s7) 0}.topline{padding-bottom:var(--s7)}.hero-grid,.thesis,.insight-grid,.fact-grid,.compare,.experiments,.source-grid{grid-template-columns:1fr}.hero-number{margin-top:var(--s5)}.timeline{grid-template-columns:repeat(2,1fr)}.time-block{min-height:var(--min-time-small)}.section-head{display:block}.footer .wrap{display:block}.footer .wrap>*+*{margin-top:var(--s3)}}
 @media print{@page{size:1280px 1810px;margin:0}html,body{width:var(--print-width)!important;max-width:var(--print-width)!important}body{print-color-adjust:exact;-webkit-print-color-adjust:exact}.wrap{width:var(--w)!important}.hero-grid{grid-template-columns:var(--hero-columns)!important}.thesis,.insight-grid,.experiments{grid-template-columns:repeat(3,1fr)!important}.timeline{grid-template-columns:repeat(7,1fr)!important}.fact-grid,.compare,.source-grid{grid-template-columns:repeat(2,1fr)!important}.insight,.fact-card,.experiment,.time-block{break-inside:avoid}.nav{display:none}}
 </style>
+  <!-- gallery:seo:start -->
+  <link rel="canonical" href="https://shengdabai.github.io/AI-Research-Gallery/ai-industry-models/20260929-dhh-rails-world-2026.html">
+  <meta name="description" content="DHH 用 63 分钟讲述 AI 编程的狂喜、转向与风险。这里把演讲主张、独立证据、可操作的验证分开，供创作者和小团队判断下一步。">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI Research Gallery">
+  <meta property="og:title" content="DHH Rails World 2026｜观点与证据地图">
+  <meta property="og:description" content="DHH 用 63 分钟讲述 AI 编程的狂喜、转向与风险。这里把演讲主张、独立证据、可操作的验证分开，供创作者和小团队判断下一步。">
+  <meta property="og:url" content="https://shengdabai.github.io/AI-Research-Gallery/ai-industry-models/20260929-dhh-rails-world-2026.html">
+  <!-- gallery:seo:end -->
 </head>
 <body>
 <header class="hero"><div class="wrap"><div class="topline"><span class="eyebrow">RAILS WORLD 2026 · 演讲证据地图</span><a href="#sources">查看来源 ↓</a></div><div class="hero-grid"><div><h1>代码会消失吗？<br><em>判断力不会。</em></h1><p class="dek">DHH 用 63 分钟讲述 AI 编程的狂喜、转向与风险。这里把演讲主张、独立证据、可操作的验证分开，供创作者和小团队判断下一步。</p><div class="hero-meta"><span>958 段英文字幕</span><span>00:00:07—01:02:55</span><span>7 个主题章节</span><span>2026-09-23 · Austin 演讲</span><span>2026-09-29 整理</span></div></div><div class="hero-number"><b>22</b><span>个主要主张与观察</span><p>覆盖生产率、原生应用、Rust、Rails、CLI、架构、安全与经济类比。时间均为 SRT 相对时间，不是公开视频时间码。</p></div></div></div></header>
@@ -58,4 +68,33 @@
 <section class="section" id="experiments"><div class="wrap"><div class="section-head"><div><span class="eyebrow">NEXT 30 DAYS</span><h2>三个成本可控的验证实验</h2><p class="section-lead">事先写下成功阈值与停止条件；数据不支持时，改做法，不为观点找借口。</p></div></div><div class="experiments"><article class="experiment"><span class="index">01</span><h3>同一需求，人工与代理并跑</h3><p>挑 6—10 个规模相近、可回滚的工单，随机分配或交叉执行，隐藏验收相同。</p><ul><li>记录从需求到上线的总工时。</li><li>7/30 天后复测缺陷与返工。</li><li>把审查和提示成本计入。</li></ul><p class="metric">决策指标：净周期、缺陷率、审查时长。</p></article><article class="experiment"><span class="index">02</span><h3>给一个真实工作流做受限 CLI</h3><p>选择只读查询或可撤销动作，如从项目、邮件和日程汇总个人待办。</p><ul><li>明确调用者身份和作用域。</li><li>记录参数、结果与错误回执。</li><li>拿 30 个已知答案问题测准确性。</li></ul><p class="metric">决策指标：完成率、误报、越权次数。</p></article><article class="experiment"><span class="index">03</span><h3>原生重写先验证一个关键任务</h3><p>选一个现有移动端痛点，做小范围原生切片，而非整站重写。</p><ul><li>和 Web/混合实现同条件测试。</li><li>包含无障碍、离线、崩溃与同步。</li><li>真实用户盲测并记录留存。</li></ul><p class="metric">决策指标：任务成功率、性能、维护成本。</p></article></div></div></section>
 <section class="section" id="sources"><div class="wrap"><div class="section-head"><div><span class="eyebrow">SOURCES & METHOD</span><h2>出处、边界与可追溯性</h2></div></div><div class="source-grid"><a href="https://rubyonrails.org/2026/9/18/rails-world-2026-livestream-and-sponsors">Rails Foundation · Rails World 2026 官方活动页</a><a href="https://www.youtube.com/watch?v=V9SxpJpHuus">Rails Foundation 官方活动页所链接的开幕直播</a><a href="https://rubyonrails.org/ai">Rails Foundation · Agent Benchmark</a><a href="https://www.kodak.com/en/company/page/photography-history">Kodak · 摄影史与 Brownie</a><a href="https://www.nga.gov/stories/articles/1874-birth-impressionism">National Gallery of Art · 印象派 1874</a><a href="https://www.computerhistory.org/revolution/story/359">Computer History Museum · 美国 ATM 1969</a><a href="https://www.bls.gov/oes/2017/May/oes433071.htm">US BLS · 2017 年柜员就业数据</a><a href="https://www.bls.gov/news.release/archives/ocwage_05172011.htm">US BLS · 2010 年柜员就业数据</a><a href="https://www.imf.org/external/pubs/ft/fandd/2015/03/bessen.htm">James Bessen / IMF · ATM 与柜员就业</a><a href="https://www.bls.gov/ooh/office-and-administrative-support/tellers.htm">US BLS · 2025 年柜员展望</a><a href="https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/">METR · 早 2025 年资深开发者随机试验</a><a href="https://shopify.engineering/back-to-native">Shopify Engineering · Shop 原生化实践</a><a href="https://energyhistory.yale.edu/w-stanley-jevons-the-coal-question-1865/">Yale Energy History · Jevons 原始语境</a><a href="https://www.computerhistory.org/revolution/artifact/176/699">Computer History Museum · 伦敦 ATM 1967</a></div><div class="method"><p><b>原文：</b>用户提供的 SRT，958 段、00:00:07—01:02:55，逐段按原顺序保存在内部原文档案中，七个主题章节保留英文原句和时间码。原件 SHA-256：<code>380b464b693a20444cfd17f059ff08661db0bfc6a0863ca504f0216c62761d6f</code>。SRT 可能含自动转录误听；本报告未把转录等同官方逐字稿。</p><p><b>核查方法：</b>先从 SRT 提取主张，再用公开原始资料核对能验证的日期、数字与案例。演讲自报而缺少外部资料的项目保留原口径并标注。外部资料与 SRT 发表时点可能不同；本页不将后来的数据反写为演讲当时已知事实。</p><p><b>编辑与审校：</b>事实由原字幕及可追溯来源核对。</p></div></div></section>
 </main><footer class="footer"><div class="wrap"><span>DHH Rails World 2026 · 观点与证据地图</span><span>研究整理 · 2026-09-29 · 读者可用来源链接自行复核</span></div></footer>
+<!-- gallery:nav:start -->
+<style id="arg-gallery-bar-style">
+.arg-gallery-bar{box-sizing:border-box;width:100%;margin:32px 0 0;padding:14px 20px;border-top:1px solid rgba(128,128,128,.24);background:rgba(128,128,128,.07);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;font-size:13px;line-height:1.5;position:relative;z-index:200}
+.arg-gallery-bar-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
+.arg-gallery-bar-links{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.arg-gallery-bar a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px;opacity:.88}
+.arg-gallery-bar a:hover{opacity:1}
+.arg-gallery-bar a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.arg-gallery-bar-home{font-weight:600}
+.arg-gallery-bar-sep{opacity:.45}
+@media print{.arg-gallery-bar{display:none}}
+</style>
+<nav class="arg-gallery-bar" aria-label="AI Research Gallery 导航">
+  <div class="arg-gallery-bar-inner">
+    <div class="arg-gallery-bar-links">
+      <a class="arg-gallery-bar-home" href="../index.html">← 返回 AI Research Gallery 目录</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../index.html?cat=ai-industry-models">分类：AI 行业与模型研究</a>
+    </div>
+    <div class="arg-gallery-bar-links">
+      <a href="https://zturnsgo.com" target="_blank" rel="noopener noreferrer">zturnsgo.com</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="https://github.com/shengdabai/Agent-Toolforge" target="_blank" rel="noopener noreferrer">Agent-Toolforge</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../feed.xml">RSS</a>
+    </div>
+  </div>
+</nav>
+<!-- gallery:nav:end -->
 </body></html>

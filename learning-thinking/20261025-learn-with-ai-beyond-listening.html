@@ -9,7 +9,18 @@
 /* compact breakpoint: 760px; centralized query exception required by CSS syntax. */
 @media(max-width:760px){:root{--hero-cols:1fr;--wide-cols:1fr;--grid-cols:1fr;--input-cols:1fr 1fr;--flow-cols:1fr 1fr;--s7:3rem;--aside:100%}.wrap{padding-left:var(--s3);padding-right:var(--s3)}.hero{gap:var(--s4)}.section-head{gap:var(--s2)}.measure,.plan li{grid-template-columns:1fr;gap:var(--s2)}.nav{position:static}.nav .wrap{gap:var(--s2) var(--s4)}.masthead{flex-wrap:wrap}.nodes{grid-template-columns:1fr 1fr}.network{padding:var(--s3)}.tag{display:block;width:max-content;margin-bottom:var(--s2)}.form-grid{grid-template-columns:1fr}.flow li{min-width:0}h1{overflow-wrap:anywhere}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}button{transition:none}}
-</style></head><body><a href="#main" class="skip">跳到正文</a>
+</style>
+  <!-- gallery:seo:start -->
+  <link rel="canonical" href="https://shengdabai.github.io/AI-Research-Gallery/learning-thinking/20261025-learn-with-ai-beyond-listening.html">
+  <meta name="description" content="AI 可以帮你解释、出题和纠错。判断是否学会，要看你在撤掉提示、隔一段时间之后，还能否独立完成任务。">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI Research Gallery">
+  <meta property="og:title" content="用 AI 学会，而不只是听懂｜学习科学核查与练习指南">
+  <meta property="og:description" content="AI 可以帮你解释、出题和纠错。判断是否学会，要看你在撤掉提示、隔一段时间之后，还能否独立完成任务。">
+  <meta property="og:url" content="https://shengdabai.github.io/AI-Research-Gallery/learning-thinking/20261025-learn-with-ai-beyond-listening.html">
+  <!-- gallery:seo:end -->
+</head><body><a href="#main" class="skip">跳到正文</a>
 <div class="wrap"><header class="masthead"><b>学习研究室 · AI × LEARNING</b><span class="eyebrow">原文核查 / 实践指南 / 2026.10.25</span></header>
 <div class="hero"><div><span class="kicker">把“听懂了”变成“我会做”</span><h1>用 AI 学会，<br>而不只是听懂。</h1><p class="intro">AI 可以帮你解释、出题和纠错。判断是否学会，要看你在撤掉提示、隔一段时间之后，还能否独立完成任务。</p><p class="muted">基于所给学习文稿的分析研究。保留高频练习、反馈和小任务的方向，补齐主动回忆、可靠核验与新情境应用。</p><a href="#practice">直接生成我的练习计划 ↓</a></div><aside class="hero-aside"><span class="eyebrow">先带走三个判断</span><ol><li>把反复接触，改成<strong>间隔后的主动回忆</strong>。</li><li>把 AI 给出的答案，转成<strong>你下一次独立尝试</strong>。</li><li>把“感觉会了”，交给<strong>延迟测试与新任务</strong>检验。</li></ol><p class="small">这是可调整的学习建议，不是效果承诺。</p></aside></div></div>
 <nav class="nav" aria-label="页面目录"><div class="wrap"><a href="#claims">01 原文核查</a><a href="#representation">02 表征与联系</a><a href="#cycle">03 学习循环</a><a href="#evidence">04 AI 研究</a><a href="#practice">05 动手练习</a><a href="#measure">06 独立验收</a><a href="#sources">07 来源与审核</a></div></nav>
@@ -37,4 +48,34 @@ $('#generate').onclick=generate;$('#copy').onclick=()=>{const tasks=[...$('#plan
 const scoreNames=[['assisted','有 AI 的练习'],['delayed','延迟、无 AI'],['transfer','新情境、无 AI']];
 function scores(){const out=$('#score-chart');out.replaceChildren();let count=0,invalid=false;for(const [id,label]of scoreNames){const input=$('#'+id),raw=input.value;const n=Number(raw);const valid=raw!==''&&Number.isFinite(n)&&n>=0&&n<=100&&Number.isInteger(n);input.setAttribute('aria-invalid',String(raw!==''&&!valid));if(raw!==''&&!valid)invalid=true;const row=document.createElement('div');row.className='measure';const l=document.createElement('span');l.textContent=label+'：'+(valid?n+'%':'未记录');const track=document.createElement('div');track.className='bar-track';track.setAttribute('aria-hidden','true');const bar=document.createElement('div');bar.className='bar';bar.style.width=(valid?n:0)+'%';track.append(bar);row.append(l,track);out.append(row);if(valid)count++}$('#score-note').textContent=invalid?'请填写 0—100 的整数。无效值不会进入图表。':count?`已记录 ${count} 项。它们只代表所填任务的表现；不能据此计算 AI 的因果效果或保证已经掌握。`:'尚未记录成绩。条形图只呈现你的输入，不自动判定掌握程度。'}
 document.querySelectorAll('.score').forEach(x=>x.addEventListener('input',scores));$('#copy-scores').onclick=()=>copyText(scoreNames.map(([id,l])=>{const raw=$('#'+id).value,n=Number(raw);return l+'：'+(raw===''?'未记录':Number.isInteger(n)&&n>=0&&n<=100?n+'%':'无效（须为0—100整数）')}).join('\n')+'\n任务与条件：'+$('#notes').value,$('#score-copy-status'));generate();scores();
-</script></body></html>
+</script>
+<!-- gallery:nav:start -->
+<style id="arg-gallery-bar-style">
+.arg-gallery-bar{box-sizing:border-box;width:100%;margin:32px 0 0;padding:14px 20px;border-top:1px solid rgba(128,128,128,.24);background:rgba(128,128,128,.07);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;font-size:13px;line-height:1.5;position:relative;z-index:200}
+.arg-gallery-bar-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
+.arg-gallery-bar-links{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.arg-gallery-bar a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px;opacity:.88}
+.arg-gallery-bar a:hover{opacity:1}
+.arg-gallery-bar a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.arg-gallery-bar-home{font-weight:600}
+.arg-gallery-bar-sep{opacity:.45}
+@media print{.arg-gallery-bar{display:none}}
+</style>
+<nav class="arg-gallery-bar" aria-label="AI Research Gallery 导航">
+  <div class="arg-gallery-bar-inner">
+    <div class="arg-gallery-bar-links">
+      <a class="arg-gallery-bar-home" href="../index.html">← 返回 AI Research Gallery 目录</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../index.html?cat=learning-thinking">分类：学习思维与成长</a>
+    </div>
+    <div class="arg-gallery-bar-links">
+      <a href="https://zturnsgo.com" target="_blank" rel="noopener noreferrer">zturnsgo.com</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="https://github.com/shengdabai/Agent-Toolforge" target="_blank" rel="noopener noreferrer">Agent-Toolforge</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../feed.xml">RSS</a>
+    </div>
+  </div>
+</nav>
+<!-- gallery:nav:end -->
+</body></html>

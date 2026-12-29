@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="阅读耐力的中英文研究、证据边界、四周练习与 AI 对读方法。"><title>20260913-2331-阅读耐力｜AI时代的深度阅读与训练</title><style>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="阅读耐力的中英文研究、证据边界、四周练习与 AI 对读方法。"><title>阅读耐力｜AI时代的深度阅读与训练</title><style>
 /* TOKEN SOURCE: primitives → semantic roles; all authored design constants live here.
    Structural keywords/zero/100% and chart data percentages are not design tokens.
    Responsive breakpoint token: compact=760px, declared once in the media rule.
@@ -21,7 +21,17 @@
 @media screen and (max-width:760px){:root{--gutter:var(--mobile-gutter);--f-h1:var(--f-mobile-h1);--f-h2:var(--f-mobile-h2);--f-hero-sub:var(--f-mobile-sub);--f-symbol:var(--f-mobile-symbol);--chart-label:var(--mobile-bar-label)}main{padding:0 var(--mobile-gutter)}.masthead{flex-wrap:wrap;padding:var(--s4) var(--mobile-gutter)}.hero{grid-template-columns:1fr;gap:var(--s5);padding-top:var(--s7)}.hero-aside{display:grid;grid-template-columns:auto 1fr;gap:var(--s4)}.big-word{grid-row:span 2}.hero-aside .stamp{display:none}.hero-aside p{margin:0}.toc{position:static;display:grid;grid-template-columns:var(--mobile-nav-columns);gap:var(--s2)}.chapter{padding:var(--s7) 0}.split,.two-col,.methods,.workbench{grid-template-columns:1fr;gap:var(--s5)}.flow,.week-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.flow>div{padding:var(--s4)}.callout,blockquote,.workbench,.prompt-box,.closing{padding:var(--s5)}.evidence-feature{display:block}.evidence-number{margin-bottom:var(--s5)}.plan-result{padding-left:0;border-left:0;border-top:var(--border) solid var(--line);padding-top:var(--s5)}.log-grid,.library-tools{grid-template-columns:1fr}.prompt-head{flex-wrap:wrap}th,td{padding:var(--s3) var(--s2)}.biblio{overflow-wrap:anywhere}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}button,.button{transition:none}}
 @media print{@page{size:1280px 1800px;margin:0}/* Print tokens: page-width=1280px, page-height=1800px; zero margin preserves the desktop canvas. */body{width:var(--page-width);print-color-adjust:exact;-webkit-print-color-adjust:exact}.masthead button,.toc,.actions,#copyPrompt,.library-tools,#refCount,.workbench,.log-section{display:none}.chapter{break-inside:auto;padding:var(--s7) 0}h2,h3,summary{break-after:avoid}.ref,figure,.week-grid article{break-inside:avoid}.ref[hidden]{display:block!important}.ref details>*{display:block}main{max-width:var(--content-width)}a{color:inherit}footer{padding-bottom:var(--s5)}}
-</style></head><body>
+</style>
+  <!-- gallery:seo:start -->
+  <link rel="canonical" href="https://shengdabai.github.io/AI-Research-Gallery/learning-thinking/20260913-ai-era-deep-reading-endurance.html">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI Research Gallery">
+  <meta property="og:title" content="阅读耐力｜AI时代的深度阅读与训练">
+  <meta property="og:description" content="阅读耐力的中英文研究、证据边界、四周练习与 AI 对读方法。">
+  <meta property="og:url" content="https://shengdabai.github.io/AI-Research-Gallery/learning-thinking/20260913-ai-era-deep-reading-endurance.html">
+  <!-- gallery:seo:end -->
+</head><body>
 <header class="masthead"><a href="#top" class="brand">READING / 阅读研究笔记</a><span>研究截止 · 2026.09.13</span><button id="print" class="quiet">打印 / 保存 PDF</button></header>
 <main id="top">
 <section class="hero">
@@ -213,4 +223,34 @@ $('export').onclick=()=>{const rows=[['日期','材料','阅读分钟','即时�
 renderLogs();if(memoryOnly)$('storageStatus').textContent='当前浏览器存储不可用；可记录后立即导出 CSV。';
 $('copyPrompt').onclick=async()=>{const text=$('promptText').textContent;try{await navigator.clipboard.writeText(text);$('copyStatus').textContent='指令已复制。';}catch(e){const range=document.createRange();range.selectNodeContents($('promptText'));const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);$('copyStatus').textContent='自动复制不可用；已选中指令，请按系统复制快捷键。';}};
 let printOpen=[];window.addEventListener('beforeprint',()=>{printOpen=[...document.querySelectorAll('details')].map(el=>[el,el.open]);printOpen.forEach(([el])=>el.open=true);});window.addEventListener('afterprint',()=>printOpen.forEach(([el,was])=>el.open=was));$('print').onclick=()=>window.print();
-</script></body></html>
+</script>
+<!-- gallery:nav:start -->
+<style id="arg-gallery-bar-style">
+.arg-gallery-bar{box-sizing:border-box;width:100%;margin:32px 0 0;padding:14px 20px;border-top:1px solid rgba(128,128,128,.24);background:rgba(128,128,128,.07);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;font-size:13px;line-height:1.5;position:relative;z-index:200}
+.arg-gallery-bar-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
+.arg-gallery-bar-links{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.arg-gallery-bar a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px;opacity:.88}
+.arg-gallery-bar a:hover{opacity:1}
+.arg-gallery-bar a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.arg-gallery-bar-home{font-weight:600}
+.arg-gallery-bar-sep{opacity:.45}
+@media print{.arg-gallery-bar{display:none}}
+</style>
+<nav class="arg-gallery-bar" aria-label="AI Research Gallery 导航">
+  <div class="arg-gallery-bar-inner">
+    <div class="arg-gallery-bar-links">
+      <a class="arg-gallery-bar-home" href="../index.html">← 返回 AI Research Gallery 目录</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../index.html?cat=learning-thinking">分类：学习思维与成长</a>
+    </div>
+    <div class="arg-gallery-bar-links">
+      <a href="https://zturnsgo.com" target="_blank" rel="noopener noreferrer">zturnsgo.com</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="https://github.com/shengdabai/Agent-Toolforge" target="_blank" rel="noopener noreferrer">Agent-Toolforge</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../feed.xml">RSS</a>
+    </div>
+  </div>
+</nav>
+<!-- gallery:nav:end -->
+</body></html>

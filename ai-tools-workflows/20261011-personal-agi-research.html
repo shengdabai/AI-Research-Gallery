@@ -13,7 +13,17 @@ header{background:var(--paper);border-bottom:var(--border) solid var(--line);pad
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 .pro-refinement{margin-block:var(--p7);max-width:var(--read)}.pro-refinement h3{margin-top:var(--p5)}.pro-refinement h2{margin-block:var(--p4)}
-</style></head><body>
+</style>
+  <!-- gallery:seo:start -->
+  <link rel="canonical" href="https://shengdabai.github.io/AI-Research-Gallery/ai-tools-workflows/20261011-personal-agi-research.html">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI Research Gallery">
+  <meta property="og:title" content="个人 AGI：从爆红笔记到可验收的工作系统">
+  <meta property="og:description" content="基于 Garry Tan 个人 AGI 链接笔记的证据核验、系统架构、多视角分析与净收益测算。">
+  <meta property="og:url" content="https://shengdabai.github.io/AI-Research-Gallery/ai-tools-workflows/20261011-personal-agi-research.html">
+  <!-- gallery:seo:end -->
+</head><body>
 <a class="skip" href="#main">跳到报告正文</a>
 <header><div class="wrap"><div class="meta"><span>研究快照 · 2026-10-11</span><span>笔记分析 / 官方资料 / 研究反证</span></div><div class="hero"><div><p class="kicker">OWN YOUR INTELLIGENCE</p><h1>个人 AGI<br/>怎样成为<br/>可用的资产</h1><p class="intro">“个人 AGI”先从一类反复发生的工作检验：相对现有工具，能否交出质量不降、人工总负担更低的结果？长期记忆与执行权限分别取证。先验证增益与生效边界，再补系统层次和选择部署位置；可靠的半自动流程也可以是终点。</p><p class="hero-note">“个人 AGI”在这里是一种产品与架构主张。它没有证明科学意义上的通用人工智能已经实现。</p></div><aside class="hero-panel"><p class="kicker">先记住三个判断</p><ol><li><strong>厂商方向有依据。</strong>官方产品已向持续任务与个人上下文发展。</li><li><strong>倍率要降级。</strong>个人自报、代码行数和星数不能替代工作效果。</li><li><strong>从一项工作开始。</strong>先做出可靠结果，再扩大记忆、权限和自动化。</li></ol></aside></div></div></header>
 <div class="wrap"><nav aria-label="报告目录"><a href="#argument">论点地图</a><a href="#claims">主张核验</a><a href="#trend">产品趋势</a><a href="#architecture">系统架构</a><a href="#effect">效果证据</a><a href="#views">八个视角</a><a href="#choice">路线比较</a><a href="#skill">Skill 样例</a><a href="#economics">净收益测算</a><a href="#plan">行动计划</a><a href="#business">商业验证</a><a href="#sources">来源与限制</a><a href="#pro-insight">Pro 增量研究</a></nav>
@@ -91,4 +101,34 @@ const inputs=ids.map(id=>document.getElementById(id)),values=document.getElement
 function displayNumber(value,digits=1){return Math.abs(value)>=1e9?value.toExponential(3):value.toFixed(digits)}
 function calculate(announce=false){const statusLine=document.getElementById('calc-status');if(!announce)statusLine.textContent='';const raw=inputs.map(i=>i.value.trim());const v=raw.map(Number);let invalid=false;inputs.forEach((input,j)=>{const bad=raw[j]===''||!Number.isFinite(v[j])||v[j]<0;input.setAttribute('aria-invalid',String(bad));invalid=invalid||bad});const [n,b,a,m,s,c]=v;const net=n*(b-a)-m,steady=net*20/60,first=steady-s,days=net>0?s*60/net:NaN;invalid=invalid||![net,steady,first,c].every(Number.isFinite)||(net>0&&!Number.isFinite(days));values.hidden=invalid;error.hidden=!invalid;if(!invalid)error.textContent='';const message=document.getElementById('calc-message');message.hidden=invalid;if(invalid){error.textContent='请为每项填写有限的非负数；输入过大时请缩小数值。';if(announce){document.getElementById('calc-status').hidden=false;document.getElementById('calc-status').textContent='输入无效，请检查数值。'}return}document.getElementById('net').textContent=displayNumber(net)+' 分钟';document.getElementById('steady').textContent=displayNumber(steady)+' 小时';document.getElementById('first').textContent=displayNumber(first)+' 小时';document.getElementById('break-even').textContent=s===0?'无需抵消':net>0?(days<0.05?'<0.1':displayNumber(days))+' 个工作日':'每日净值不为正，无法抵消';document.getElementById('cost').textContent=displayNumber(c,2)+' 元';if(announce){document.getElementById('calc-status').hidden=false;document.getElementById('calc-status').textContent='每天净节省 '+displayNumber(net)+' 分钟。'}message.textContent=net>0?'这是工时测算，不是收入预测。现金投入没有在这里“回本”。':'当前每天没有净节省。减少维护、检查与返工，或重新选择任务。'}
 inputs.forEach(input=>{input.addEventListener('input',()=>calculate(false));input.addEventListener('change',()=>calculate(true))});document.getElementById('reset').hidden=false;document.getElementById('reset').addEventListener('click',()=>{inputs.forEach((input,j)=>input.value=defaults[j]);calculate(true)});calculate();
-</script><script id="pro-refinement-receipt" type="application/json">{"packet_id": "html-upgrade-20261011-3", "surface": "iab", "visible_model": "Pro", "model_identity_basis": "user_default_assumption", "result_received": true, "backend_model_identity_verified": false, "native_control_available": false, "feishu_end_to_end_verified": false}</script></body></html>
+</script>
+<!-- gallery:nav:start -->
+<style id="arg-gallery-bar-style">
+.arg-gallery-bar{box-sizing:border-box;width:100%;margin:32px 0 0;padding:14px 20px;border-top:1px solid rgba(128,128,128,.24);background:rgba(128,128,128,.07);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;font-size:13px;line-height:1.5;position:relative;z-index:200}
+.arg-gallery-bar-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
+.arg-gallery-bar-links{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.arg-gallery-bar a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px;opacity:.88}
+.arg-gallery-bar a:hover{opacity:1}
+.arg-gallery-bar a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.arg-gallery-bar-home{font-weight:600}
+.arg-gallery-bar-sep{opacity:.45}
+@media print{.arg-gallery-bar{display:none}}
+</style>
+<nav class="arg-gallery-bar" aria-label="AI Research Gallery 导航">
+  <div class="arg-gallery-bar-inner">
+    <div class="arg-gallery-bar-links">
+      <a class="arg-gallery-bar-home" href="../index.html">← 返回 AI Research Gallery 目录</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../index.html?cat=ai-tools-workflows">分类：AI 工具与工作流</a>
+    </div>
+    <div class="arg-gallery-bar-links">
+      <a href="https://zturnsgo.com" target="_blank" rel="noopener noreferrer">zturnsgo.com</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="https://github.com/shengdabai/Agent-Toolforge" target="_blank" rel="noopener noreferrer">Agent-Toolforge</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../feed.xml">RSS</a>
+    </div>
+  </div>
+</nav>
+<!-- gallery:nav:end -->
+</body></html>

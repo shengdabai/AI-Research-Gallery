@@ -22,7 +22,17 @@
 @media(max-width:760px){.wrap{padding-inline:var(--s5)}.hero,.section-head,.standfirst{grid-template-columns:1fr;gap:var(--s5)}.hero{padding-top:var(--s7)}.hero-aside{padding-top:var(--s4)}.grid3,.branch,.formgrid{grid-template-columns:1fr}.grid2{grid-template-columns:1fr}.pipeline{grid-template-columns:repeat(2,minmax(0,1fr))}.claim{grid-template-columns:1fr;gap:var(--s3)}.feedback{grid-template-columns:1fr}.faults{grid-template-columns:1fr}section{padding-block:var(--s7)}.contract>div{grid-template-columns:1fr;gap:var(--s1)}.lab,.diagram,blockquote{padding:var(--s5)}.outputs{grid-template-columns:1fr}.outputs .result{font-size:var(--f4)}.top{flex-wrap:wrap;gap:var(--s2)}.standfirst{padding:var(--s5)}}
 @media(max-width:420px){.wrap{padding-inline:var(--s4)}.pipeline{grid-template-columns:1fr}.source-list li{grid-template-columns:1fr;gap:var(--s2)}.timeline li{grid-template-columns:1fr;gap:var(--s2)}.barrow{grid-template-columns:var(--control) minmax(0,1fr) minmax(var(--control),max-content)}.diagram,.lab,blockquote{padding:var(--s4)}}
 @media print{nav,.skip,button{display:none}body{background:var(--surface)}section{break-inside:auto}.hero{padding-top:var(--s5)}a{color:inherit}.wrap{max-width:100%}}
-</style></head><body><a class="skip" href="#main">跳到正文</a><div class="wrap"><header><div class="top"><span class="eyebrow">WORK SYSTEMS / 研究与实践</span><span class="meta">2026.10.17 · 资料核验版 · 约 20 分钟</span></div><div class="hero"><div><div class="eyebrow">从逐轮问答，到持续交付</div><h1>把 AI 的工作，<br><span class="accent">交代到能验收。</span></h1><p class="lead">“把 AI 当员工”保留了一个有用的想法：交代结果，让系统持续推进。但真正让它夜间运行的，是任务契约、运行环境和检查机制。</p></div><aside class="hero-aside"><strong>先挑一项只读任务。</strong><p>给出时间范围、证据要求和停止条件。先观察产物与失败，再决定是否扩大权限。</p><p class="meta">适合创作者、独立开发者与小团队。页面提供研究和试点设计；本次没有安装后台服务。</p></aside></div><div class="standfirst"><div><span class="eyebrow">核心判断</span><p class="meta space">事实 / 推断 / 建议已分开</p></div><p>目标不是让 AI 一直忙，而是让它在授权范围内持续产出可检查的结果；遇到无法判断的状态，留下证据并安全停止。</p></div><nav aria-label="章节导航"><a href="#claims">01 原稿核查</a><a href="#modes">02 选择执行方式</a><a href="#runtime">03 运行系统</a><a href="#manual">04 任务手册</a><a href="#night">05 夜间案例</a><a href="#feedback">06 改进循环</a><a href="#lab">07 参数实验</a><a href="#pilot">08 七天试点</a><a href="#rewrite">09 优化稿</a><a href="#sources">10 来源与验收</a></nav></header>
+</style>
+  <!-- gallery:seo:start -->
+  <link rel="canonical" href="https://shengdabai.github.io/AI-Research-Gallery/ai-tools-workflows/20261017-ai-as-employee-acceptance-system.html">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI Research Gallery">
+  <meta property="og:title" content="把 AI 当员工｜持续执行与验收系统研究">
+  <meta property="og:description" content="把AI员工叙事改造成可验收的持续执行方案：原稿核查、运行架构、任务手册、夜间试点、可靠性与成本情景。">
+  <meta property="og:url" content="https://shengdabai.github.io/AI-Research-Gallery/ai-tools-workflows/20261017-ai-as-employee-acceptance-system.html">
+  <!-- gallery:seo:end -->
+</head><body><a class="skip" href="#main">跳到正文</a><div class="wrap"><header><div class="top"><span class="eyebrow">WORK SYSTEMS / 研究与实践</span><span class="meta">2026.10.17 · 资料核验版 · 约 20 分钟</span></div><div class="hero"><div><div class="eyebrow">从逐轮问答，到持续交付</div><h1>把 AI 的工作，<br><span class="accent">交代到能验收。</span></h1><p class="lead">“把 AI 当员工”保留了一个有用的想法：交代结果，让系统持续推进。但真正让它夜间运行的，是任务契约、运行环境和检查机制。</p></div><aside class="hero-aside"><strong>先挑一项只读任务。</strong><p>给出时间范围、证据要求和停止条件。先观察产物与失败，再决定是否扩大权限。</p><p class="meta">适合创作者、独立开发者与小团队。页面提供研究和试点设计；本次没有安装后台服务。</p></aside></div><div class="standfirst"><div><span class="eyebrow">核心判断</span><p class="meta space">事实 / 推断 / 建议已分开</p></div><p>目标不是让 AI 一直忙，而是让它在授权范围内持续产出可检查的结果；遇到无法判断的状态，留下证据并安全停止。</p></div><nav aria-label="章节导航"><a href="#claims">01 原稿核查</a><a href="#modes">02 选择执行方式</a><a href="#runtime">03 运行系统</a><a href="#manual">04 任务手册</a><a href="#night">05 夜间案例</a><a href="#feedback">06 改进循环</a><a href="#lab">07 参数实验</a><a href="#pilot">08 七天试点</a><a href="#rewrite">09 优化稿</a><a href="#sources">10 来源与验收</a></nav></header>
 <main id="main"><noscript><p class="noscript space">JavaScript 已禁用。正文、流程、试点和来源仍可阅读；参数实验显示默认示例，修改控件不会重新计算。</p></noscript>
 <section id="claims"><div class="section-head"><div><span class="num">01 / CLAIM AUDIT</span><h2>保留委派意识，补齐执行条件。</h2></div><p>原材料是用户提供的匿名口述。没有说话者、原视频、发布日期或运行记录。以下不把自述当作成功案例。</p></div><dl class="claims">
 <div class="claim"><dt>“不要把 AI 当聊天工具，要当员工。”</dt><dd><span class="tag rec">改写</span>把它用于有交付物的任务委派，是可尝试的用法；聊天仍适合澄清需求。员工类比不赋予 AI 意识、责任能力或行动权限。<p class="meta">这是使用建议，不能由类比推导技术能力。</p></dd></div>
@@ -49,4 +59,33 @@
 
 </section>
 </main><footer><p>一项任务，明确的授权，可检查的产物。先验证这一项，再扩大下一项。</p></footer></div>
+<!-- gallery:nav:start -->
+<style id="arg-gallery-bar-style">
+.arg-gallery-bar{box-sizing:border-box;width:100%;margin:32px 0 0;padding:14px 20px;border-top:1px solid rgba(128,128,128,.24);background:rgba(128,128,128,.07);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;font-size:13px;line-height:1.5;position:relative;z-index:200}
+.arg-gallery-bar-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
+.arg-gallery-bar-links{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.arg-gallery-bar a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px;opacity:.88}
+.arg-gallery-bar a:hover{opacity:1}
+.arg-gallery-bar a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.arg-gallery-bar-home{font-weight:600}
+.arg-gallery-bar-sep{opacity:.45}
+@media print{.arg-gallery-bar{display:none}}
+</style>
+<nav class="arg-gallery-bar" aria-label="AI Research Gallery 导航">
+  <div class="arg-gallery-bar-inner">
+    <div class="arg-gallery-bar-links">
+      <a class="arg-gallery-bar-home" href="../index.html">← 返回 AI Research Gallery 目录</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../index.html?cat=ai-tools-workflows">分类：AI 工具与工作流</a>
+    </div>
+    <div class="arg-gallery-bar-links">
+      <a href="https://zturnsgo.com" target="_blank" rel="noopener noreferrer">zturnsgo.com</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="https://github.com/shengdabai/Agent-Toolforge" target="_blank" rel="noopener noreferrer">Agent-Toolforge</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../feed.xml">RSS</a>
+    </div>
+  </div>
+</nav>
+<!-- gallery:nav:end -->
 </body></html>

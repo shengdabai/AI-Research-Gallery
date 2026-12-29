@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="全方位理解 macOS、Windows、Linux 与 UNIX，重点比较本地 AI、CUDA、训练和生产部署。">
-  <title>20260822-1243-操作系统 × AI：全景选择指南</title>
+  <title>操作系统 × AI：全景选择指南</title>
   <style>
     :root{--ink:#172222;--paper:#f4f0e7;--white:#fffdf8;--coral:#ff6548;--coral-soft:#ffc7b8;--blue:#59b6ff;--blue-soft:#cce9ff;--lime:#b9e45b;--lime-soft:#e1f2aa;--amber:#ffc85f;--amber-soft:#ffe5a4;--muted:#5c6867;--line:rgba(23,34,34,.2)}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,"SF Pro Display","PingFang SC","Microsoft YaHei",system-ui,sans-serif}a{color:inherit;text-decoration:none}button,select{font:inherit}.wrap{padding:110px clamp(22px,7vw,112px)}
@@ -43,6 +43,15 @@
     @media(max-width:650px){.deep-grid,.hardware-grid,.virt-map,.security-grid,.tco-grid,.mission-grid,.quiz-grid{grid-template-columns:1fr}.quick-nav{display:grid;grid-template-columns:1fr 1fr}.toolbox button{padding:9px;font-size:12px}.offline-badge{display:none}.search-box{display:block}.search-count{margin-top:8px}.security-card,.learn-card{border-right:1px solid}.mission-grid{border-right:1px solid}}
     .quiz-q.correct{border:3px solid #4c8b3b;background:#f3ffe9}.quiz-q.wrong{border:3px solid var(--coral);background:#fff3ef}.score.s1{color:#d7dfdd}.command-table code,.learn-card code{overflow-wrap:anywhere}.table-scroll+.lab-note{margin-top:10px}.quick-nav{max-width:820px}.quick-nav a{text-align:center}.memory-control .lab-note select{margin:6px;padding:8px}.memory-control .lab-note p{margin:8px 0 0}.sources a[title] small:after{content:' · 需联网';color:#8a2e1d;font-weight:800}
 </style>
+  <!-- gallery:seo:start -->
+  <link rel="canonical" href="https://shengdabai.github.io/AI-Research-Gallery/ai-tools-workflows/20260822-os-ai-selection-guide.html">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI Research Gallery">
+  <meta property="og:title" content="操作系统 × AI：全景选择指南">
+  <meta property="og:description" content="全方位理解 macOS、Windows、Linux 与 UNIX，重点比较本地 AI、CUDA、训练和生产部署。">
+  <meta property="og:url" content="https://shengdabai.github.io/AI-Research-Gallery/ai-tools-workflows/20260822-os-ai-selection-guide.html">
+  <!-- gallery:seo:end -->
 </head>
 <body>
   <div class="progress" id="progress"></div><div class="offline-badge" id="offline-badge">✓ 单文件离线可用</div><div class="toolbox"><button id="font-toggle" type="button" aria-pressed="false">A+ 大字</button><button id="top-button" type="button">↑ 顶部</button></div><div class="toast" id="toast" role="status"></div>
@@ -65,7 +74,7 @@
 
   <section class="wrap line-top"><div class="section-head compact"><div><p class="chapter">误区清单</p><h2>最后拆掉 6 个偏见</h2></div><p>系统选型最危险的不是知识少，而是把局部经验当成普遍规律。</p></div><div class="faq"><details><summary>“Mac 做 AI 一定最快”<span>＋</span></summary><p>错。它在本地推理的能效、容量与易用性上突出，但 CUDA 训练与多 GPU 不是强项。</p></details><details><summary>“Linux 就是一个系统版本”<span>＋</span></summary><p>不准确。Linux 是内核；Ubuntu、Fedora、Debian 等发行版才是完整系统。</p></details><details><summary>“Windows 没法做 Linux AI”<span>＋</span></summary><p>过时。WSL 2 能运行 Linux 工具、容器和受支持的 CUDA 工作负载。</p></details><details><summary>“UNIX 与 Linux 是一回事”<span>＋</span></summary><p>不是。UNIX® 涉及规范与认证；Linux 是类 UNIX 内核。</p></details><details><summary>“显存越大，模型一定越快”<span>＋</span></summary><p>不一定。容量决定能否装下；速度还受带宽、算力、量化和内核优化影响。</p></details><details><summary>“换系统就能提高 AI 效率”<span>＋</span></summary><p>未必。若主要使用云模型，流程自动化通常比换系统更重要。</p></details></div></section>
 
-  <section class="wrap sources" id="sources"><div class="section-head"><div><p class="chapter">资料与边界</p><h2>依据官方原始资料，<br>保留适用条件</h2></div><p>评分是典型工作流的专业判断，不是硬件基准测试。实际采购或部署前应再次核对兼容矩阵。</p></div><div class="source-grid"><a href="https://www.opengroup.org/openbrand/register/" target="_blank"><span>01</span><div><strong>The Open Group · UNIX 认证名录</strong><small>macOS 的 UNIX 认证与商标边界</small></div><b>↗</b></a><a href="https://www.kernel.org/linux.html" target="_blank"><span>02</span><div><strong>Linux Kernel Archives</strong><small>Linux 内核与完整发行版的区别</small></div><b>↗</b></a><a href="https://ml-explore.github.io/mlx/build/html/index.html" target="_blank"><span>03</span><div><strong>Apple ML Research · MLX</strong><small>Apple silicon、统一内存与 MLX</small></div><b>↗</b></a><a href="https://developer.apple.com/metal/" target="_blank"><span>04</span><div><strong>Apple Developer · Metal</strong><small>Apple GPU 的机器学习计算接口</small></div><b>↗</b></a><a href="https://docs.pytorch.org/docs/stable/notes/mps.html" target="_blank"><span>05</span><div><strong>PyTorch · MPS backend</strong><small>PyTorch 在 macOS 上使用 Metal</small></div><b>↗</b></a><a href="https://learn.microsoft.com/en-us/windows/wsl/tutorials/gpu-compute" target="_blank"><span>06</span><div><strong>Microsoft · GPU 加速 WSL</strong><small>CUDA、DirectML 与 WSL 路径</small></div><b>↗</b></a><a href="https://docs.nvidia.com/cuda/wsl-user-guide/index.html" target="_blank"><span>07</span><div><strong>NVIDIA · CUDA on WSL</strong><small>WSL 的 Linux CUDA 应用与限制</small></div><b>↗</b></a><a href="https://docs.nvidia.com/cuda/cuda-installation-guide-linux/" target="_blank"><span>08</span><div><strong>NVIDIA · CUDA for Linux</strong><small>Linux 支持与 CUDA 安装基线</small></div><b>↗</b></a><a href="https://learn.microsoft.com/en-us/windows/ai/directml/dml" target="_blank"><span>09</span><div><strong>Microsoft · DirectML</strong><small>DirectX 12 上的机器学习抽象层</small></div><b>↗</b></a><a href="https://rocm.docs.amd.com/projects/install-on-linux/en/latest/reference/system-requirements.html" target="_blank"><span>10</span><div><strong>AMD ROCm · Linux requirements</strong><small>AMD GPU 的 Linux 支持边界</small></div><b>↗</b></a></div><div class="method"><strong>判断方法</strong><p><b>事实：</b>官方文档明确的系统、认证、API 与支持范围。 <b>推断：</b>由工具链一致性、生态成熟度和维护成本得出的工作流判断。 <b>建议：</b>典型场景的默认选型；你的必需软件、预算和现有硬件优先级更高。</p></div></section>
+  <section class="wrap sources" id="sources"><div class="section-head"><div><p class="chapter">资料与边界</p><h2>依据官方原始资料，<br>保留适用条件</h2></div><p>评分是典型工作流的专业判断，不是硬件基准测试。实际采购或部署前应再次核对兼容矩阵。</p></div><div class="source-grid"><a href="https://www.opengroup.org/openbrand/register/" target="_blank" rel="noopener noreferrer"><span>01</span><div><strong>The Open Group · UNIX 认证名录</strong><small>macOS 的 UNIX 认证与商标边界</small></div><b>↗</b></a><a href="https://www.kernel.org/linux.html" target="_blank" rel="noopener noreferrer"><span>02</span><div><strong>Linux Kernel Archives</strong><small>Linux 内核与完整发行版的区别</small></div><b>↗</b></a><a href="https://ml-explore.github.io/mlx/build/html/index.html" target="_blank" rel="noopener noreferrer"><span>03</span><div><strong>Apple ML Research · MLX</strong><small>Apple silicon、统一内存与 MLX</small></div><b>↗</b></a><a href="https://developer.apple.com/metal/" target="_blank" rel="noopener noreferrer"><span>04</span><div><strong>Apple Developer · Metal</strong><small>Apple GPU 的机器学习计算接口</small></div><b>↗</b></a><a href="https://docs.pytorch.org/docs/stable/notes/mps.html" target="_blank" rel="noopener noreferrer"><span>05</span><div><strong>PyTorch · MPS backend</strong><small>PyTorch 在 macOS 上使用 Metal</small></div><b>↗</b></a><a href="https://learn.microsoft.com/en-us/windows/wsl/tutorials/gpu-compute" target="_blank" rel="noopener noreferrer"><span>06</span><div><strong>Microsoft · GPU 加速 WSL</strong><small>CUDA、DirectML 与 WSL 路径</small></div><b>↗</b></a><a href="https://docs.nvidia.com/cuda/wsl-user-guide/index.html" target="_blank" rel="noopener noreferrer"><span>07</span><div><strong>NVIDIA · CUDA on WSL</strong><small>WSL 的 Linux CUDA 应用与限制</small></div><b>↗</b></a><a href="https://docs.nvidia.com/cuda/cuda-installation-guide-linux/" target="_blank" rel="noopener noreferrer"><span>08</span><div><strong>NVIDIA · CUDA for Linux</strong><small>Linux 支持与 CUDA 安装基线</small></div><b>↗</b></a><a href="https://learn.microsoft.com/en-us/windows/ai/directml/dml" target="_blank" rel="noopener noreferrer"><span>09</span><div><strong>Microsoft · DirectML</strong><small>DirectX 12 上的机器学习抽象层</small></div><b>↗</b></a><a href="https://rocm.docs.amd.com/projects/install-on-linux/en/latest/reference/system-requirements.html" target="_blank" rel="noopener noreferrer"><span>10</span><div><strong>AMD ROCm · Linux requirements</strong><small>AMD GPU 的 Linux 支持边界</small></div><b>↗</b></a></div><div class="method"><strong>判断方法</strong><p><b>事实：</b>官方文档明确的系统、认证、API 与支持范围。 <b>推断：</b>由工具链一致性、生态成熟度和维护成本得出的工作流判断。 <b>建议：</b>典型场景的默认选型；你的必需软件、预算和现有硬件优先级更高。</p></div></section>
   <section class="wrap deep" id="foundations"><div class="section-head"><div><p class="chapter">08 · 底层原理</p><h2>九个概念，建立真正的系统脑图</h2></div><p>输入关键词过滤卡片。每张卡都回答：它是什么、为什么重要、如何观察。</p></div><div class="search-box"><label for="concept-search">概念检索</label><input id="concept-search" type="search" placeholder="试试：内存、权限、驱动、ARM…"><span id="search-count">9 / 9</span></div><div class="deep-grid">
     <details class="learn-card" open><summary>内核与系统调用 <span>Kernel / syscall</span></summary><p>内核拥有最高权限，调度 CPU、内存和设备。应用通过系统调用请求打开文件、创建进程或访问网络，而不是直接碰硬件。</p><code>应用 → API / runtime → syscall → 内核 → 驱动</code></details>
     <details class="learn-card"><summary>进程与线程 <span>Process / thread</span></summary><p>进程是资源与隔离边界，线程是其中的执行流。AI 数据加载、Web 服务并发和图形界面卡顿，都与调度有关。</p><code>观察：ps / tasklist / Get-Process</code></details>
@@ -149,5 +158,34 @@
     document.querySelectorAll('a[target="_blank"]').forEach(a=>{a.rel='noopener noreferrer';a.title=(a.title?a.title+'；':'')+'需要联网，新窗口打开'});
     document.querySelectorAll('.table-scroll').forEach((box,i)=>{box.setAttribute('role','region');box.setAttribute('aria-label','可横向滚动的数据表 '+(i+1));const hint=document.createElement('p');hint.className='lab-note';hint.textContent='↔ 窄屏可左右滑动查看全部列';box.before(hint)});
   </script>
+<!-- gallery:nav:start -->
+<style id="arg-gallery-bar-style">
+.arg-gallery-bar{box-sizing:border-box;width:100%;margin:32px 0 0;padding:14px 20px;border-top:1px solid rgba(128,128,128,.24);background:rgba(128,128,128,.07);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;font-size:13px;line-height:1.5;position:relative;z-index:200}
+.arg-gallery-bar-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
+.arg-gallery-bar-links{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.arg-gallery-bar a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px;opacity:.88}
+.arg-gallery-bar a:hover{opacity:1}
+.arg-gallery-bar a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.arg-gallery-bar-home{font-weight:600}
+.arg-gallery-bar-sep{opacity:.45}
+@media print{.arg-gallery-bar{display:none}}
+</style>
+<nav class="arg-gallery-bar" aria-label="AI Research Gallery 导航">
+  <div class="arg-gallery-bar-inner">
+    <div class="arg-gallery-bar-links">
+      <a class="arg-gallery-bar-home" href="../index.html">← 返回 AI Research Gallery 目录</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../index.html?cat=ai-tools-workflows">分类：AI 工具与工作流</a>
+    </div>
+    <div class="arg-gallery-bar-links">
+      <a href="https://zturnsgo.com" target="_blank" rel="noopener noreferrer">zturnsgo.com</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="https://github.com/shengdabai/Agent-Toolforge" target="_blank" rel="noopener noreferrer">Agent-Toolforge</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../feed.xml">RSS</a>
+    </div>
+  </div>
+</nav>
+<!-- gallery:nav:end -->
 </body>
 </html>

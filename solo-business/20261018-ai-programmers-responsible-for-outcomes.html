@@ -9,7 +9,18 @@
 /* Named breakpoint token: compact = 48rem. CSS custom properties cannot drive media query thresholds. */
 @media(max-width:48rem){.wrap{padding-inline:var(--s3)}.hero,.section-head,.calc,.grid2,.grid3,.sources{grid-template-columns:1fr}.hero{padding-block:var(--s6);gap:var(--s5)}.section-head{gap:var(--s4);margin-bottom:var(--s5)}section{padding-block:var(--s6)}.mapping,.flow,.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.mapping article{padding-inline:var(--s2)}.claim-top{flex-direction:column;gap:var(--s2)}.timeline{padding-left:var(--s4)}.nav .wrap{gap:var(--s3)}.panel,.study,.result{padding:var(--s4)}.sources{gap:var(--s5)}.fields{gap:var(--s3)}.closing{font-size:var(--h3)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}button{transition:none}}
-</style></head><body><a class="skip" href="#main">跳到正文</a>
+</style>
+  <!-- gallery:seo:start -->
+  <link rel="canonical" href="https://shengdabai.github.io/AI-Research-Gallery/solo-business/20261018-ai-programmers-responsible-for-outcomes.html">
+  <meta name="description" content="为什么部分程序员更早感到AI的冲击？关键是他们更常遇到“描述任务—机器执行—检查结果”的完整过程。这个优势可以学习，也有明确边界。">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI Research Gallery">
+  <meta property="og:title" content="从写代码到负责结果｜AI与程序员叙事研究">
+  <meta property="og:description" content="为什么部分程序员更早感到AI的冲击？关键是他们更常遇到“描述任务—机器执行—检查结果”的完整过程。这个优势可以学习，也有明确边界。">
+  <meta property="og:url" content="https://shengdabai.github.io/AI-Research-Gallery/solo-business/20261018-ai-programmers-responsible-for-outcomes.html">
+  <!-- gallery:seo:end -->
+</head><body><a class="skip" href="#main">跳到正文</a>
 <header class="wrap top"><span class="eyebrow">Field Notes / AI & Software / 2026.10.18</span><span class="meta">匿名口述材料 · 证据核验与行动研究</span></header>
 <main id="main"><div class="wrap hero"><div><span class="eyebrow">从餐厅故事，回到可验证的工作</span><h1>从写代码<br>到负责结果</h1><p class="intro">为什么部分程序员更早感到AI的冲击？关键是他们更常遇到“描述任务—机器执行—检查结果”的完整过程。这个优势可以学习，也有明确边界。</p></div><aside class="verdict"><h2>原文的方向有价值，数字和推论需要重写。</h2><p>AI正在降低部分软件任务的执行门槛。但“99%不写代码”“胜过99.9%程序员”“剩余51%岗位等待替代”，都没有被所给材料证明。</p><p class="meta">本报告保留启发，逐项标记证据边界；不推断匿名讲述者身份。</p></aside></div>
 <nav class="nav" aria-label="章节导航"><div class="wrap"><a href="#why">01 感知差异</a><a href="#timeline">02 时间线</a><a href="#claims">03 主张核验</a><a href="#evidence">04 效率证据</a><a href="#calculator">05 算总成本</a><a href="#practice">06 学什么</a><a href="#opc">07 OPC招募</a><a href="#sources">08 来源</a></div></nav>
@@ -63,4 +74,34 @@ function calculate(){let v={};for(const id of ids){const f=fields[id];if(f.value
 const h=v.produce+v.verify+v.rework+v.maintain;const b=v.base*v.rate+v.basecash;const a=h*v.rate+v.cash;const s=b-a;document.querySelector('#saving').textContent=(s<0?'−':'')+money(Math.abs(s));document.querySelector('#result-label').textContent=s>0?'假设净节省':s<0?'假设增加成本':'两种方法成本相同';document.querySelector('#base-cost').textContent=money(b);document.querySelector('#ai-cost').textContent=money(a);document.querySelector('#ai-hours').textContent=h.toLocaleString('zh-CN')+' 小时';document.querySelector('#net-hours').textContent=(v.base-h<0?'−':'')+Math.abs(v.base-h).toLocaleString('zh-CN')+' 小时';document.querySelector('#calc-status').textContent='按当前假设计算；质量未达同一验收标准时，两种成本不能直接比较。';}
 for(const f of Object.values(fields))f.addEventListener('input',calculate);
 const presets=document.querySelector('#presets');presets.hidden=false;presets.addEventListener('click',e=>{const b=e.target.closest('button[data-preset]');if(!b)return;const vals=b.dataset.preset==='rework'?[8,0,2,3,4,2,100,20]:b.dataset.preset==='efficient'?[8,0,1,1,0.5,0.5,100,20]:initial;ids.forEach((id,i)=>fields[id].value=vals[i]);calculate();});calculate();
-</script></body></html>
+</script>
+<!-- gallery:nav:start -->
+<style id="arg-gallery-bar-style">
+.arg-gallery-bar{box-sizing:border-box;width:100%;margin:32px 0 0;padding:14px 20px;border-top:1px solid rgba(128,128,128,.24);background:rgba(128,128,128,.07);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;font-size:13px;line-height:1.5;position:relative;z-index:200}
+.arg-gallery-bar-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
+.arg-gallery-bar-links{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.arg-gallery-bar a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px;opacity:.88}
+.arg-gallery-bar a:hover{opacity:1}
+.arg-gallery-bar a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.arg-gallery-bar-home{font-weight:600}
+.arg-gallery-bar-sep{opacity:.45}
+@media print{.arg-gallery-bar{display:none}}
+</style>
+<nav class="arg-gallery-bar" aria-label="AI Research Gallery 导航">
+  <div class="arg-gallery-bar-inner">
+    <div class="arg-gallery-bar-links">
+      <a class="arg-gallery-bar-home" href="../index.html">← 返回 AI Research Gallery 目录</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../index.html?cat=solo-business">分类：一人公司与商业模式</a>
+    </div>
+    <div class="arg-gallery-bar-links">
+      <a href="https://zturnsgo.com" target="_blank" rel="noopener noreferrer">zturnsgo.com</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="https://github.com/shengdabai/Agent-Toolforge" target="_blank" rel="noopener noreferrer">Agent-Toolforge</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../feed.xml">RSS</a>
+    </div>
+  </div>
+</nav>
+<!-- gallery:nav:end -->
+</body></html>

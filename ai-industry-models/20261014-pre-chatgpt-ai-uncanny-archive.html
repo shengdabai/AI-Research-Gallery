@@ -15,7 +15,18 @@
 /* Responsive token: narrow=430px */
 @media(max-width:430px){.enhanced .controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}main,.top-inner,.footer-inner{width:calc(100% - var(--s6))}.hero-art,.intro,.valley{padding:var(--s4)}.timeline li{grid-template-columns:1fr;gap:var(--s2)}.controls{gap:var(--s2)}.controls button{flex:1}.source-list li{gap:var(--s2)}.top nav{gap:var(--s3)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style></head><body><a class="skip" href="#main">跳到正文</a><header class="top"><div class="top-inner"><div class="wordmark">AI ARCHIVE / 档案 01</div><nav aria-label="章节导航"><a href="#history">时间线</a><a href="#mechanisms">拆机制</a><a href="#audit">核验表</a><a href="#script">修订口播</a><a href="#sources">来源</a></nav></div></header>
+</style>
+  <!-- gallery:seo:start -->
+  <link rel="canonical" href="https://shengdabai.github.io/AI-Research-Gallery/ai-industry-models/20261014-pre-chatgpt-ai-uncanny-archive.html">
+  <meta name="description" content="分析结论：三种体验需要分别解释。声音的接缝、对话的失配和图像的特征放大，不能统一归因于“AI精神状态异常”。这里保留怪谈的叙事感，同时让证据决定事实的写法。">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI Research Gallery">
+  <meta property="og:title" content="AI 怪谈档案：ChatGPT 之前，机器为什么显得诡异？">
+  <meta property="og:description" content="分析结论：三种体验需要分别解释。声音的接缝、对话的失配和图像的特征放大，不能统一归因于“AI精神状态异常”。这里保留怪谈的叙事感，同时让证据决定事实的写法。">
+  <meta property="og:url" content="https://shengdabai.github.io/AI-Research-Gallery/ai-industry-models/20261014-pre-chatgpt-ai-uncanny-archive.html">
+  <!-- gallery:seo:end -->
+</head><body><a class="skip" href="#main">跳到正文</a><header class="top"><div class="top-inner"><div class="wordmark">AI ARCHIVE / 档案 01</div><nav aria-label="章节导航"><a href="#history">时间线</a><a href="#mechanisms">拆机制</a><a href="#audit">核验表</a><a href="#script">修订口播</a><a href="#sources">来源</a></nav></div></header>
 <main id="main"><div class="hero"><div><div class="eyebrow">1966 → 2022 / 声音 · 对话 · 视觉</div><h1>ChatGPT 之前，<br/>AI 为什么显得<br/><em>那么诡异？</em></h1><div class="meta"><span>基于来稿分析与补充</span><span>核验日 2026.10.14</span><span>离线可读 · 18 项来源</span></div></div><figure class="hero-art"><svg aria-labelledby="hero-title" role="img" viewbox="0 0 440 360"><title id="hero-title">早期AI的声音波形、对话框与眼睛图案，均为设计示意</title><rect class="art-base" height="86" rx="10" width="408" x="16" y="18"></rect><path class="art-line" d="M36 62h14l8-18 12 44 14-60 12 64 12-36 10 16h30l8-14 12 34 12-56 14 48 12-18h120"></path><rect class="art-base" height="72" rx="10" width="272" x="16" y="124"></rect><rect class="art-base" height="62" rx="10" width="272" x="152" y="210"></rect><path class="art-eye" d="M36 319Q86 276 136 319Q86 355 36 319Z"></path><circle class="art-pupil" cx="86" cy="317" r="15"></circle><path class="art-eye" d="M186 319Q236 276 286 319Q236 355 186 319Z"></path><circle class="art-pupil" cx="236" cy="317" r="15"></circle></svg><figcaption>创作示意，不是历史截图、Siri 波形或 DeepDream 输出。</figcaption></figure></div>
 <div class="intro"><strong>这段稿子的好问题：为什么一种技术会让人觉得“像人，又不对劲”？</strong><p>分析结论：三种体验需要分别解释。声音的接缝、对话的失配和图像的特征放大，不能统一归因于“AI精神状态异常”。这里保留怪谈的叙事感，同时让证据决定事实的写法。</p><p><strong>案例选择限制：</strong>本页选择的是容易引起注意的体验，不代表整个早期AI时代。拿旧产品的失败片段与新产品的精选成功展示相比较，不能据此判断一代技术的总体优劣。</p></div>
 <section id="history"><div class="number">01 / 时间档案</div><div class="section-head"><h2>不是从“笨机器”突然跳到 GPT</h2><span>选取相关节点，并非完整 AI 史</span></div><p>ChatGPT 是一次面向公众的产品节点。在它之前，规则系统、统计学习和神经网络已经并存；这些路线后来也没有互相彻底取代。</p><ol class="timeline">
@@ -62,4 +73,34 @@ dreamButtons.forEach(b=>b.addEventListener('click',()=>setDream(Number(b.dataset
 const filters=[...document.querySelectorAll('[data-filter]')];
 function filterAudit(kind){let count=0;filters.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===kind)));document.querySelectorAll('.audit-row').forEach(row=>{row.hidden=kind!=='all'&&row.dataset.kind!==kind;if(!row.hidden)count++;});document.getElementById('audit-count').textContent='显示'+count+'条 / 共15条';}
 filters.forEach(b=>b.addEventListener('click',()=>filterAudit(b.dataset.filter)));filterAudit('all');
-</script></body></html>
+</script>
+<!-- gallery:nav:start -->
+<style id="arg-gallery-bar-style">
+.arg-gallery-bar{box-sizing:border-box;width:100%;margin:32px 0 0;padding:14px 20px;border-top:1px solid rgba(128,128,128,.24);background:rgba(128,128,128,.07);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;font-size:13px;line-height:1.5;position:relative;z-index:200}
+.arg-gallery-bar-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
+.arg-gallery-bar-links{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.arg-gallery-bar a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px;opacity:.88}
+.arg-gallery-bar a:hover{opacity:1}
+.arg-gallery-bar a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.arg-gallery-bar-home{font-weight:600}
+.arg-gallery-bar-sep{opacity:.45}
+@media print{.arg-gallery-bar{display:none}}
+</style>
+<nav class="arg-gallery-bar" aria-label="AI Research Gallery 导航">
+  <div class="arg-gallery-bar-inner">
+    <div class="arg-gallery-bar-links">
+      <a class="arg-gallery-bar-home" href="../index.html">← 返回 AI Research Gallery 目录</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../index.html?cat=ai-industry-models">分类：AI 行业与模型研究</a>
+    </div>
+    <div class="arg-gallery-bar-links">
+      <a href="https://zturnsgo.com" target="_blank" rel="noopener noreferrer">zturnsgo.com</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="https://github.com/shengdabai/Agent-Toolforge" target="_blank" rel="noopener noreferrer">Agent-Toolforge</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../feed.xml">RSS</a>
+    </div>
+  </div>
+</nav>
+<!-- gallery:nav:end -->
+</body></html>

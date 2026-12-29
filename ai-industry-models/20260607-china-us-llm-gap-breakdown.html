@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>20260607-2146-中美大模型差距全景拆解</title>
+  <title>中美大模型差距全景拆解</title>
   <style>
     :root {
       --ink:#16211f;
@@ -165,6 +165,16 @@
       .radar-labels { display:none; }
     }
   </style>
+  <!-- gallery:seo:start -->
+  <link rel="canonical" href="https://shengdabai.github.io/AI-Research-Gallery/ai-industry-models/20260607-china-us-llm-gap-breakdown.html">
+  <meta name="description" content="基于微信长文《别再问追没追上：中美大模型的真实差距在这里（1.5万字）》的逐环节拆解，并补充开放模型、消费应用、国内 App、API 成本、Agent 工具链与视频生成的外部核验。">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI Research Gallery">
+  <meta property="og:title" content="中美大模型差距全景拆解">
+  <meta property="og:description" content="基于微信长文《别再问追没追上：中美大模型的真实差距在这里（1.5万字）》的逐环节拆解，并补充开放模型、消费应用、国内 App、API 成本、Agent 工具链与视频生成的外部核验。">
+  <meta property="og:url" content="https://shengdabai.github.io/AI-Research-Gallery/ai-industry-models/20260607-china-us-llm-gap-breakdown.html">
+  <!-- gallery:seo:end -->
 </head>
 <body>
   <header class="hero">
@@ -821,20 +831,20 @@
       <p class="lead">本报告把原文作为分析对象，把外部来源作为事实核验。价格、榜单、月活这类数据会变化，后续使用前应重新核对。</p>
       <table class="source-table">
         <thead><tr><th>#</th><th>来源</th><th>用途</th><th>置信度</th></tr></thead>
-        <tbody><tr><td>1</td><td><a href="https://mp.weixin.qq.com/s/CdPqzFpqfmNX-r8A1VPeYA" target="_blank" rel="noreferrer">微信原文</a></td><td>原文观点、章节结构、作者结论</td><td>原始材料</td></tr>
-<tr><td>2</td><td><a href="https://huggingface.co/blog/huggingface/state-of-os-hf-spring-2026" target="_blank" rel="noreferrer">Hugging Face: State of Open Source on Hugging Face Spring 2026</a></td><td>开放模型下载、地区结构、Qwen 衍生模型、开源生态</td><td>高</td></tr>
-<tr><td>3</td><td><a href="https://a16z.com/100-gen-ai-apps-6/" target="_blank" rel="noreferrer">a16z: Top 100 Gen AI Consumer Apps, 6th Edition</a></td><td>全球消费者 AI 产品采用、ChatGPT 与 Gemini 量级差异</td><td>中高，依赖 SimilarWeb/Sensor Tower 口径</td></tr>
-<tr><td>4</td><td><a href="https://www.questmobile.com.cn/research/report/2046482337382842370/" target="_blank" rel="noreferrer">QuestMobile 2026 Q1 AI 应用洞察</a></td><td>中国 AI 原生 App 月活、豆包/千问/DeepSeek 国内格局</td><td>中高，商业数据口径</td></tr>
-<tr><td>5</td><td><a href="https://atomproject.ai/atom_report.pdf" target="_blank" rel="noreferrer">ATOM Report: Measuring the Open Language Model Ecosystem</a></td><td>开放模型下载、衍生、OpenRouter 推理用量的补充证据</td><td>中高，研究报告口径</td></tr>
-<tr><td>6</td><td><a href="https://openrouter.ai/rankings" target="_blank" rel="noreferrer">OpenRouter Rankings</a></td><td>模型路由真实用量的方向性证据</td><td>中，网页动态加载导致具体排名需实时查看</td></tr>
-<tr><td>7</td><td><a href="https://www.swebench.com/" target="_blank" rel="noreferrer">SWE-bench Official Leaderboards</a></td><td>软件工程任务评测定义与 Verified 子集口径</td><td>高，具体分数随榜单更新</td></tr>
-<tr><td>8</td><td><a href="https://api-docs.deepseek.com/quick_start/pricing" target="_blank" rel="noreferrer">DeepSeek API Docs: Models &amp; Pricing</a></td><td>DeepSeek V4 Flash/Pro 上下文、工具调用、API 价格</td><td>高，官方价格页</td></tr>
-<tr><td>9</td><td><a href="https://www.alibabacloud.com/help/en/model-studio/model-pricing" target="_blank" rel="noreferrer">Alibaba Cloud Model Studio Pricing</a></td><td>Qwen 系列 API 价格、区域部署口径</td><td>高，官方价格页</td></tr>
-<tr><td>10</td><td><a href="https://developers.openai.com/api/docs/pricing" target="_blank" rel="noreferrer">OpenAI API Pricing</a></td><td>GPT 系列 API 价格、视频/图像价格口径</td><td>高，官方价格页</td></tr>
-<tr><td>11</td><td><a href="https://platform.claude.com/docs/en/about-claude/pricing" target="_blank" rel="noreferrer">Anthropic Claude API Pricing</a></td><td>Claude Sonnet/Opus 价格、长上下文和数据驻留口径</td><td>高，官方价格页</td></tr>
-<tr><td>12</td><td><a href="https://blog.google/innovation-and-ai/technology/ai/veo-3-1-ingredients-to-video/" target="_blank" rel="noreferrer">Google: Veo 3.1 update</a></td><td>Veo 视频生成产品化入口</td><td>高，官方博客</td></tr>
-<tr><td>13</td><td><a href="https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-30-model-ushering-era-where-everyone-can-be" target="_blank" rel="noreferrer">Kuaishou: Kling AI 3.0 launch</a></td><td>Kling 3.0 视频生成能力与产品化</td><td>高，官方新闻稿</td></tr>
-<tr><td>14</td><td><a href="https://seed.bytedance.com/blog/seedance-2-0-official-launch" target="_blank" rel="noreferrer">ByteDance Seed: Seedance 2.0 launch</a></td><td>Seedance 2.0 视频生成能力</td><td>高，官方博客</td></tr></tbody>
+        <tbody><tr><td>1</td><td><a href="https://mp.weixin.qq.com/s/CdPqzFpqfmNX-r8A1VPeYA" target="_blank" rel="noreferrer noopener">微信原文</a></td><td>原文观点、章节结构、作者结论</td><td>原始材料</td></tr>
+<tr><td>2</td><td><a href="https://huggingface.co/blog/huggingface/state-of-os-hf-spring-2026" target="_blank" rel="noreferrer noopener">Hugging Face: State of Open Source on Hugging Face Spring 2026</a></td><td>开放模型下载、地区结构、Qwen 衍生模型、开源生态</td><td>高</td></tr>
+<tr><td>3</td><td><a href="https://a16z.com/100-gen-ai-apps-6/" target="_blank" rel="noreferrer noopener">a16z: Top 100 Gen AI Consumer Apps, 6th Edition</a></td><td>全球消费者 AI 产品采用、ChatGPT 与 Gemini 量级差异</td><td>中高，依赖 SimilarWeb/Sensor Tower 口径</td></tr>
+<tr><td>4</td><td><a href="https://www.questmobile.com.cn/research/report/2046482337382842370/" target="_blank" rel="noreferrer noopener">QuestMobile 2026 Q1 AI 应用洞察</a></td><td>中国 AI 原生 App 月活、豆包/千问/DeepSeek 国内格局</td><td>中高，商业数据口径</td></tr>
+<tr><td>5</td><td><a href="https://atomproject.ai/atom_report.pdf" target="_blank" rel="noreferrer noopener">ATOM Report: Measuring the Open Language Model Ecosystem</a></td><td>开放模型下载、衍生、OpenRouter 推理用量的补充证据</td><td>中高，研究报告口径</td></tr>
+<tr><td>6</td><td><a href="https://openrouter.ai/rankings" target="_blank" rel="noreferrer noopener">OpenRouter Rankings</a></td><td>模型路由真实用量的方向性证据</td><td>中，网页动态加载导致具体排名需实时查看</td></tr>
+<tr><td>7</td><td><a href="https://www.swebench.com/" target="_blank" rel="noreferrer noopener">SWE-bench Official Leaderboards</a></td><td>软件工程任务评测定义与 Verified 子集口径</td><td>高，具体分数随榜单更新</td></tr>
+<tr><td>8</td><td><a href="https://api-docs.deepseek.com/quick_start/pricing" target="_blank" rel="noreferrer noopener">DeepSeek API Docs: Models &amp; Pricing</a></td><td>DeepSeek V4 Flash/Pro 上下文、工具调用、API 价格</td><td>高，官方价格页</td></tr>
+<tr><td>9</td><td><a href="https://www.alibabacloud.com/help/en/model-studio/model-pricing" target="_blank" rel="noreferrer noopener">Alibaba Cloud Model Studio Pricing</a></td><td>Qwen 系列 API 价格、区域部署口径</td><td>高，官方价格页</td></tr>
+<tr><td>10</td><td><a href="https://developers.openai.com/api/docs/pricing" target="_blank" rel="noreferrer noopener">OpenAI API Pricing</a></td><td>GPT 系列 API 价格、视频/图像价格口径</td><td>高，官方价格页</td></tr>
+<tr><td>11</td><td><a href="https://platform.claude.com/docs/en/about-claude/pricing" target="_blank" rel="noreferrer noopener">Anthropic Claude API Pricing</a></td><td>Claude Sonnet/Opus 价格、长上下文和数据驻留口径</td><td>高，官方价格页</td></tr>
+<tr><td>12</td><td><a href="https://blog.google/innovation-and-ai/technology/ai/veo-3-1-ingredients-to-video/" target="_blank" rel="noreferrer noopener">Google: Veo 3.1 update</a></td><td>Veo 视频生成产品化入口</td><td>高，官方博客</td></tr>
+<tr><td>13</td><td><a href="https://ir.kuaishou.com/news-releases/news-release-details/kling-ai-launches-30-model-ushering-era-where-everyone-can-be" target="_blank" rel="noreferrer noopener">Kuaishou: Kling AI 3.0 launch</a></td><td>Kling 3.0 视频生成能力与产品化</td><td>高，官方新闻稿</td></tr>
+<tr><td>14</td><td><a href="https://seed.bytedance.com/blog/seedance-2-0-official-launch" target="_blank" rel="noreferrer noopener">ByteDance Seed: Seedance 2.0 launch</a></td><td>Seedance 2.0 视频生成能力</td><td>高，官方博客</td></tr></tbody>
       </table>
     </div>
   </section>
@@ -859,5 +869,34 @@
       });
     });
   </script>
+<!-- gallery:nav:start -->
+<style id="arg-gallery-bar-style">
+.arg-gallery-bar{box-sizing:border-box;width:100%;margin:32px 0 0;padding:14px 20px;border-top:1px solid rgba(128,128,128,.24);background:rgba(128,128,128,.07);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;font-size:13px;line-height:1.5;position:relative;z-index:200}
+.arg-gallery-bar-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
+.arg-gallery-bar-links{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.arg-gallery-bar a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px;opacity:.88}
+.arg-gallery-bar a:hover{opacity:1}
+.arg-gallery-bar a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.arg-gallery-bar-home{font-weight:600}
+.arg-gallery-bar-sep{opacity:.45}
+@media print{.arg-gallery-bar{display:none}}
+</style>
+<nav class="arg-gallery-bar" aria-label="AI Research Gallery 导航">
+  <div class="arg-gallery-bar-inner">
+    <div class="arg-gallery-bar-links">
+      <a class="arg-gallery-bar-home" href="../index.html">← 返回 AI Research Gallery 目录</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../index.html?cat=ai-industry-models">分类：AI 行业与模型研究</a>
+    </div>
+    <div class="arg-gallery-bar-links">
+      <a href="https://zturnsgo.com" target="_blank" rel="noopener noreferrer">zturnsgo.com</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="https://github.com/shengdabai/Agent-Toolforge" target="_blank" rel="noopener noreferrer">Agent-Toolforge</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../feed.xml">RSS</a>
+    </div>
+  </div>
+</nav>
+<!-- gallery:nav:end -->
 </body>
 </html>

@@ -6,7 +6,18 @@
 /* Single-source named breakpoint: mobile 720px. */
 @media(max-width:720px){header,main,footer{padding:var(--s5)}header{padding-top:var(--s7)}.grid,.two,.catalog{grid-template-columns:1fr}.nav{gap:var(--s4);padding:var(--s3) var(--s5)}h2{font-size:var(--sub)}.intro{font-size:var(--body)}section{margin-bottom:var(--s7)}th,td{padding:var(--s2)}}
 @media print{.nav,.filters{display:none}body{background:var(--surface)}section,.card{break-inside:avoid}a{color:var(--ink)}}
-</style></head><body>
+</style>
+  <!-- gallery:seo:start -->
+  <link rel="canonical" href="https://shengdabai.github.io/AI-Research-Gallery/ai-industry-models/20260930-openai-devday-2026-overview.html">
+  <meta name="description" content="FIELD REPORT · 2026.09.30 · 上海时间">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI Research Gallery">
+  <meta property="og:title" content="OpenAI DevDay 2026｜全景与 Astra 缺席研究">
+  <meta property="og:description" content="FIELD REPORT · 2026.09.30 · 上海时间">
+  <meta property="og:url" content="https://shengdabai.github.io/AI-Research-Gallery/ai-industry-models/20260930-openai-devday-2026-overview.html">
+  <!-- gallery:seo:end -->
+</head><body>
 <header><p class="eyebrow">FIELD REPORT · 2026.09.30 · 上海时间</p><h1>OpenAI DevDay 2026<br>智能体开始接手工作</h1><p class="intro">25 项发布全景、Sol 6.1 的经济性、Astra 6.1 缺席的证据链，以及创作者、独立开发者和小团队真正需要验证的变化。</p>
 <div class="grid"><div class="card"><span class="label">事实 A · 官方</span><div class="number">1/5</div><p>Sol 6.1 标准输入、输出单价相对 Astra 的比例。<a href="#s-sol">来源</a></p></div><div class="card"><span class="label">事实 A · 官方</span><div class="number">Astra</div><p>仍驱动 Dots；新增 Ultrafast 速度档。<a href="#s-dots">来源</a></p></div><div class="card"><span class="label b">事实 B · 媒体转述</span><div class="number">6.1 缺席</div><p>安全负责人指出授权边界、工作汇报未达门槛。<a href="#s-cbs">来源</a></p></div></div></header>
 <nav class="nav" aria-label="报告目录"><a href="#answer">Astra 为什么没更新</a><a href="#models">模型与价格</a><a href="#map">25 项发布</a><a href="#pricing">订阅变化</a><a href="#analysis">战略与行动</a><a href="#videos">视频与解读</a><a href="#sources">证据与来源</a></nav>
@@ -68,4 +79,34 @@
 <script>
 const category=document.querySelector('#category'),search=document.querySelector('#search');function filter(){let visible=0;document.querySelectorAll('#catalog article').forEach(el=>{const ok=(category.value==='all'||el.dataset.category===category.value)&&el.textContent.toLowerCase().includes(search.value.trim().toLowerCase());el.hidden=!ok;if(ok)visible++});document.querySelector('#count').textContent=visible+' / 25 项';document.querySelector('#empty').hidden=visible!==0}category.addEventListener('change',filter);search.addEventListener('input',filter);
 function calculate(){const vals=['uncached','cached','out'].map(id=>Math.max(0,Number(document.getElementById(id).value)||0));document.querySelector('#costSol').textContent='$'+(vals[0]*2+vals[1]*.1+vals[2]*10).toFixed(2);document.querySelector('#costAstra').textContent='$'+(vals[0]*10+vals[1]+vals[2]*50).toFixed(2)}['uncached','cached','out'].forEach(id=>document.getElementById(id).addEventListener('input',calculate));
-</script></body></html>
+</script>
+<!-- gallery:nav:start -->
+<style id="arg-gallery-bar-style">
+.arg-gallery-bar{box-sizing:border-box;width:100%;margin:32px 0 0;padding:14px 20px;border-top:1px solid rgba(128,128,128,.24);background:rgba(128,128,128,.07);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;font-size:13px;line-height:1.5;position:relative;z-index:200}
+.arg-gallery-bar-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
+.arg-gallery-bar-links{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.arg-gallery-bar a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px;opacity:.88}
+.arg-gallery-bar a:hover{opacity:1}
+.arg-gallery-bar a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.arg-gallery-bar-home{font-weight:600}
+.arg-gallery-bar-sep{opacity:.45}
+@media print{.arg-gallery-bar{display:none}}
+</style>
+<nav class="arg-gallery-bar" aria-label="AI Research Gallery 导航">
+  <div class="arg-gallery-bar-inner">
+    <div class="arg-gallery-bar-links">
+      <a class="arg-gallery-bar-home" href="../index.html">← 返回 AI Research Gallery 目录</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../index.html?cat=ai-industry-models">分类：AI 行业与模型研究</a>
+    </div>
+    <div class="arg-gallery-bar-links">
+      <a href="https://zturnsgo.com" target="_blank" rel="noopener noreferrer">zturnsgo.com</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="https://github.com/shengdabai/Agent-Toolforge" target="_blank" rel="noopener noreferrer">Agent-Toolforge</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../feed.xml">RSS</a>
+    </div>
+  </div>
+</nav>
+<!-- gallery:nav:end -->
+</body></html>

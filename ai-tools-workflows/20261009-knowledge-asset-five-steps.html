@@ -9,7 +9,18 @@
 @media(max-width:760px){.hero,.section-head,.explore,.friction,.knowledge-card,.worksheet,.source{grid-template-columns:1fr;gap:var(--s6)}.hero{padding-top:var(--s8)}.hero-aside{padding-top:0}.loop{grid-template-columns:1fr}.loop li{display:grid;grid-template-columns:var(--s7) 1fr;gap:var(--s4)}.loop b{grid-row:1/3;margin:0}.loop li+li{border-left:0;border-top:var(--border) solid var(--rule)}.loop strong{margin:0}.loop p{grid-column:2}.step-nav{flex-direction:row;flex-wrap:wrap}.step-nav button{flex:1 1 var(--field)}.version-grid,.ladder{grid-template-columns:1fr 1fr}.knowledge-card dl{grid-template-columns:var(--s8) 1fr}}
 @media(max-width:480px){.wrap{padding-inline:var(--s5)}.mast{letter-spacing:normal}.hero{gap:var(--s5)}h1{max-width:none}.contrast>div{padding:var(--s4) var(--s3)}.contrast strong{font-size:var(--t3)}section{padding-block:var(--s7)}.version-grid,.ladder,.fields{grid-template-columns:1fr}.step,.experiment,.preview,.knowledge-card{padding:var(--s5)}.step dl{grid-template-columns:1fr;gap:var(--s2)}.step dd{margin-bottom:var(--s4)}.equation{font-size:var(--t3)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none}}
-</style></head><body><a class="skip" href="#main">跳到正文</a><div class="wrap"><header class="mast"><span>可调用学习 / FIELD NOTES</span><a href="#today">写一张今日调用卡 ↗</a></header><main id="main">
+</style>
+  <!-- gallery:seo:start -->
+  <link rel="canonical" href="https://shengdabai.github.io/AI-Research-Gallery/ai-tools-workflows/20261009-knowledge-asset-five-steps.html">
+  <meta name="description" content="看过、眼熟、做过笔记，能让你觉得“我知道”。但当具体问题出现，你能否找到它、用出它，并根据结果修正它？">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI Research Gallery">
+  <meta property="og:title" content="从接触到调用：知识资产五步法">
+  <meta property="og:description" content="看过、眼熟、做过笔记，能让你觉得“我知道”。但当具体问题出现，你能否找到它、用出它，并根据结果修正它？">
+  <meta property="og:url" content="https://shengdabai.github.io/AI-Research-Gallery/ai-tools-workflows/20261009-knowledge-asset-five-steps.html">
+  <!-- gallery:seo:end -->
+</head><body><a class="skip" href="#main">跳到正文</a><div class="wrap"><header class="mast"><span>可调用学习 / FIELD NOTES</span><a href="#today">写一张今日调用卡 ↗</a></header><main id="main">
 <div class="hero"><div><p class="eyebrow">不是又记住了多少，而是下一次能怎样用</p><h1>从接触<br>到<span>调用</span></h1><a class="cta" href="#map">走一遍五步法 ↓</a></div><div class="hero-aside"><p>看过、眼熟、做过笔记，能让你觉得“我知道”。但当具体问题出现，你能否找到它、用出它，并根据结果修正它？</p><div class="contrast"><div><strong>接触</strong>收藏了一篇文章<br>认得一个概念<br>留下一份笔记</div><div><strong>调用</strong>知道何时用<br>改变一个判断<br>留下结果与修正</div></div><p class="small">原文用“加到大佬联系方式”作类比：联系方式不等于可获得的支持。这里借用“可调用”说明行动条件，不把人际关系简化为交易。</p></div></div>
 <section id="map"><div class="section-head"><div><p class="section-no">01 / 方法地图</p><h2>让知识经过<br>真实的工作。</h2></div><p class="section-intro">以下五步整理自用户提供的讲述。它适合以应用为目标的学习；考试、欣赏、长期基础学习，也有各自的价值。不是所有知识都必须立刻变现。</p></div><ol class="loop"><li><b>01</b><strong>抓关键</strong><p>留下会改变判断的知识。</p></li><li><b>02</b><strong>嵌入工作</strong><p>给知识一个明确的使用位置。</p></li><li><b>03</b><strong>摩擦调试</strong><p>让失败暴露使用条件。</p></li><li><b>04</b><strong>版本沉淀</strong><p>把经验写成可找回的卡片。</p></li><li><b>05</b><strong>输出分享</strong><p>把过程连成别人可走的地图。</p></li></ol><p class="return">↶ 输出后的新问题，再回到判断、实践与修正。五步是循环，不是毕业证。</p>
 <div class="explore"><nav class="step-nav" aria-label="选择学习步骤"><button aria-pressed="true" aria-controls="step1" data-step="1">01 抓关键</button><button aria-pressed="false" aria-controls="step2" data-step="2">02 嵌入工作</button><button aria-pressed="false" aria-controls="step3" data-step="3">03 摩擦调试</button><button aria-pressed="false" aria-controls="step4" data-step="4">04 版本沉淀</button><button aria-pressed="false" aria-controls="step5" data-step="5">05 输出分享</button></nav><div>
@@ -35,4 +46,33 @@ document.getElementById('reset').addEventListener('click',()=>{if(!resetArmed){r
 try{const raw=localStorage.getItem(key);if(raw){const d=JSON.parse(raw);if(d&&typeof d==='object'&&!Array.isArray(d)){ids.forEach(id=>{if(typeof d[id]==='string')fields[id].value=d[id].slice(0,fields[id].maxLength>0?fields[id].maxLength:240)});render();feedback.textContent='已载入当前浏览器中保存的本页草稿。'}else feedback.textContent='保存的草稿格式无效；未自动删除，请重新填写。'}}catch{feedback.textContent='未能读取本机草稿。你仍可填写，并复制备份。'}
 })();
 </script>
+<!-- gallery:nav:start -->
+<style id="arg-gallery-bar-style">
+.arg-gallery-bar{box-sizing:border-box;width:100%;margin:32px 0 0;padding:14px 20px;border-top:1px solid rgba(128,128,128,.24);background:rgba(128,128,128,.07);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;font-size:13px;line-height:1.5;position:relative;z-index:200}
+.arg-gallery-bar-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
+.arg-gallery-bar-links{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.arg-gallery-bar a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px;opacity:.88}
+.arg-gallery-bar a:hover{opacity:1}
+.arg-gallery-bar a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.arg-gallery-bar-home{font-weight:600}
+.arg-gallery-bar-sep{opacity:.45}
+@media print{.arg-gallery-bar{display:none}}
+</style>
+<nav class="arg-gallery-bar" aria-label="AI Research Gallery 导航">
+  <div class="arg-gallery-bar-inner">
+    <div class="arg-gallery-bar-links">
+      <a class="arg-gallery-bar-home" href="../index.html">← 返回 AI Research Gallery 目录</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../index.html?cat=ai-tools-workflows">分类：AI 工具与工作流</a>
+    </div>
+    <div class="arg-gallery-bar-links">
+      <a href="https://zturnsgo.com" target="_blank" rel="noopener noreferrer">zturnsgo.com</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="https://github.com/shengdabai/Agent-Toolforge" target="_blank" rel="noopener noreferrer">Agent-Toolforge</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../feed.xml">RSS</a>
+    </div>
+  </div>
+</nav>
+<!-- gallery:nav:end -->
 </body></html>

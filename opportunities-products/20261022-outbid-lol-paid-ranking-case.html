@@ -11,7 +11,18 @@
 @media(max-width:700px){.wrap{padding:0 var(--s4)}.hero{padding:var(--s6) 0}.verdict,.section-head,.claim,.two{grid-template-columns:1fr;gap:var(--s3)}.three,.flow{grid-template-columns:1fr 1fr}.section-head{margin-bottom:var(--s4)}section{padding:var(--s5) 0}.timeline li{grid-template-columns:1fr;gap:var(--s2)}.banner{padding:var(--s4)}}
 @media(max-width:420px){.three,.flow{grid-template-columns:1fr}.panel{padding:var(--s3)}.toolbar button{font-size:var(--text-small);padding:var(--s2)}.output{grid-template-columns:1fr 1fr}.mast{font-size:var(--text-small)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}button{transition:none}}
-</style></head><body><a class="skip" href="#main">跳到正文</a><div class="wrap"><header class="mast"><span>CASE FILE / 2026.10.22</span><span>商业路径研究 · 公开证据核对版</span></header>
+</style>
+  <!-- gallery:seo:start -->
+  <link rel="canonical" href="https://shengdabai.github.io/AI-Research-Gallery/opportunities-products/20261022-outbid-lol-paid-ranking-case.html">
+  <meta name="description" content="OUTBID.LOL · 01 / 注意力如何被定价">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI Research Gallery">
+  <meta property="og:title" content="outbid.lol：付费排名的爆发、边界与可借鉴路径">
+  <meta property="og:description" content="OUTBID.LOL · 01 / 注意力如何被定价">
+  <meta property="og:url" content="https://shengdabai.github.io/AI-Research-Gallery/opportunities-products/20261022-outbid-lol-paid-ranking-case.html">
+  <!-- gallery:seo:end -->
+</head><body><a class="skip" href="#main">跳到正文</a><div class="wrap"><header class="mast"><span>CASE FILE / 2026.10.22</span><span>商业路径研究 · 公开证据核对版</span></header>
 <main id="main"><div class="hero"><p class="kicker">OUTBID.LOL · 01 / 注意力如何被定价</p><h1>付费排第一，<br>谁得到了生意？</h1><p class="lead">找到了口播中的原型：<a href="https://outbid.lol/" target="_blank" rel="noopener noreferrer">outbid.lol ↗</a>。它把网站曝光变成公开竞价。最值得学的是清楚的交易规则、匹配的受众和可传播的付款行为；收入数字仍需保留证据边界。</p><div class="verdict"><div><p class="kicker">研究判断</p><strong>适合研究机制。<br>复制前先验证流量与买家。</strong></div><p>约26.7万美元是公开累计金额的量级，未核实净利润。17美元是特定可测仿站样本的中位数。“愤怒就是营销”出自广告主Tibo。本次官网日榜仍有新增展示，口播“今天零订单”不能当作当前事实。<a class="cite" href="#sources">查看证据与限制 ↓</a></p></div></div>
 <nav class="nav" aria-label="报告目录"><a href="#checks">口播核对</a><a href="#origin">时间线与前提</a><a href="#mechanism">竞价演示</a><a href="#business">钱从哪里来</a><a href="#advertisers">广告主效果</a><a href="#calculator">盈亏模拟</a><a href="#clones">仿站数据</a><a href="#paths">四条商业路径</a><a href="#compare">历史比较</a><a href="#lessons">借鉴与实验</a><a href="#limits">运营边界</a><a href="#sources">来源与审核</a></nav>
 <noscript><p class="notice">当前浏览器未运行JavaScript。所有研究正文仍可阅读；筛选、竞价演示和计算器需要JavaScript，计算器结果不显示为实时结果。</p></noscript>
@@ -46,4 +57,34 @@ const presets={cautious:[100,100,5,5,30,100,25],base:[100,200,10,10,50,150,50],o
 function calc(){let v={};let invalid=false;for(const k of fields){const el=document.getElementById(k);v[k]=Number(el.value);const bad=el.value.trim()===''||!Number.isFinite(v[k])||!el.checkValidity();el.setAttribute('aria-invalid',String(bad));invalid=invalid||bad}const outs=['out-customers','out-net','out-cash','out-needed'];if(invalid){document.getElementById('calc-error').textContent='请补全输入；金额和比例须在标示范围内，点击数须为整数。';for(const k of outs)document.getElementById(k).textContent='—';document.getElementById('calc-detail').textContent='输入无效，未计算。';return}document.getElementById('calc-error').textContent='';const customers=v.clicks*v.signup/100*v.paid/100*v.increment/100;const full=customers*v.margin-v.spend;const window=customers*v.margin*v.realized/100-v.spend;document.getElementById('out-customers').textContent=fmt(customers)+' 人（期望）';document.getElementById('out-net').textContent=money(full);document.getElementById('out-net').className=full>=0?'positive':'negative';document.getElementById('out-cash').textContent=money(window);document.getElementById('out-cash').className=window>=0?'positive':'negative';document.getElementById('out-needed').textContent=v.margin>0?fmt(Math.ceil(Math.round(v.spend*100)/Math.round(v.margin*100)))+' 人':'无法由零贡献覆盖';document.getElementById('calc-detail').textContent='假设：'+fmt(v.clicks)+' × '+v.signup+'% × '+v.paid+'% × '+v.increment+'% = '+fmt(customers)+' 位增量付费客户。全周期贡献 '+money(customers*v.margin)+'；观察期实现 '+v.realized+'%。不含独立销售人工、固定费用及税等。';}
 for(const k of fields)document.getElementById(k).addEventListener('input',()=>{for(const b of document.querySelectorAll('[data-preset]'))b.setAttribute('aria-pressed','false');calc()});
 for(const b of document.querySelectorAll('[data-preset]'))b.addEventListener('click',()=>{presets[b.dataset.preset].forEach((v,i)=>document.getElementById(fields[i]).value=v);for(const x of document.querySelectorAll('[data-preset]'))x.setAttribute('aria-pressed',String(x===b));calc()});drawRanks();calc();
-</script></body></html>
+</script>
+<!-- gallery:nav:start -->
+<style id="arg-gallery-bar-style">
+.arg-gallery-bar{box-sizing:border-box;width:100%;margin:32px 0 0;padding:14px 20px;border-top:1px solid rgba(128,128,128,.24);background:rgba(128,128,128,.07);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;font-size:13px;line-height:1.5;position:relative;z-index:200}
+.arg-gallery-bar-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
+.arg-gallery-bar-links{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.arg-gallery-bar a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px;opacity:.88}
+.arg-gallery-bar a:hover{opacity:1}
+.arg-gallery-bar a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.arg-gallery-bar-home{font-weight:600}
+.arg-gallery-bar-sep{opacity:.45}
+@media print{.arg-gallery-bar{display:none}}
+</style>
+<nav class="arg-gallery-bar" aria-label="AI Research Gallery 导航">
+  <div class="arg-gallery-bar-inner">
+    <div class="arg-gallery-bar-links">
+      <a class="arg-gallery-bar-home" href="../index.html">← 返回 AI Research Gallery 目录</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../index.html?cat=opportunities-products">分类：创业机会与产品评估</a>
+    </div>
+    <div class="arg-gallery-bar-links">
+      <a href="https://zturnsgo.com" target="_blank" rel="noopener noreferrer">zturnsgo.com</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="https://github.com/shengdabai/Agent-Toolforge" target="_blank" rel="noopener noreferrer">Agent-Toolforge</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../feed.xml">RSS</a>
+    </div>
+  </div>
+</nav>
+<!-- gallery:nav:end -->
+</body></html>

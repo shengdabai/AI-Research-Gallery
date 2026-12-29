@@ -10,7 +10,17 @@
 /* RESPONSIVE: compact breakpoint token=760px, single source for this document. */
 @media(max-width:760px){.wrap{padding:0 var(--s5)}.hero{grid-template-columns:1fr;gap:var(--s6);padding-top:var(--s7)}h1{font-size:var(--t-xxl)}h2{font-size:var(--t-xl)}.layout{grid-template-columns:1fr;gap:0}nav{padding-top:0;padding-bottom:var(--s6)}nav a{display:inline-block;margin-right:var(--s4)}nav p{display:none}.grid,.chain{grid-template-columns:1fr}.top{flex-wrap:wrap}.step{grid-template-columns:1fr;gap:var(--s2)}section{padding:var(--s6) 0}.card{padding:var(--s4)}.hero p{font-size:var(--t-md)}.hero-aside strong{font-size:var(--t-lg)}.table-region table{font-size:var(--t-sm);min-width:var(--table-min)}}
 
-</style></head><body>
+</style>
+  <!-- gallery:seo:start -->
+  <link rel="canonical" href="https://shengdabai.github.io/AI-Research-Gallery/solo-business/20261008-small-favors-trust-and-purchase.html">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI Research Gallery">
+  <meta property="og:title" content="小帮忙，能换来信任和购买吗？">
+  <meta property="og:description" content="从富兰克林效应到互惠与内容营销：基于逐字稿和原始研究，区分好感、分享、信任与购买，附请求自检和验证计划。">
+  <meta property="og:url" content="https://shengdabai.github.io/AI-Research-Gallery/solo-business/20261008-small-favors-trust-and-purchase.html">
+  <!-- gallery:seo:end -->
+</head><body>
 <a class="skip" href="#main">跳到正文</a><div class="wrap">
 <header class="top"><span>关系 × 心理机制 × 商业验证</span><span>逐字稿研究笔记 · 2026.10.08</span></header>
 <div class="hero"><div><p class="eyebrow" lang="en">Beyond the Franklin anecdote</p><h1>小帮忙，能换来<br>信任和购买吗？</h1><p>请求可以打开一次交流。关系可能在交流中生长。成交还需要真实需求、合适的产品和可接受的价格。</p><p class="small">基于用户提供的视频转写，补充历史原文、心理学实验与营销研究。面向创作者、独立开发者和小团队。</p></div><aside class="hero-aside"><strong>有条件的关系建议。<br>尚未成立的销售承诺。</strong><p>保留：有用内容、适度请求、尊重时间、真诚致谢。<br>修正：分享“没成本”、成为“自己人”后必然购买。</p><a href="#experiment">先看如何验证 →</a></aside></div>
@@ -80,4 +90,34 @@ const form=document.getElementById('request-form'),checks=[...form.querySelector
 function updateCheck(){const remaining=checks.filter(c=>!c.checked).length;result.classList.toggle('ready',remaining===0);result.replaceChildren();const strong=document.createElement('b');strong.textContent=remaining===0?'五项已确认。':'尚未确认 '+remaining+' 项。';result.append(strong,document.createTextNode(remaining===0?' 可以提出范围明确、可拒绝的邀请；对方仍可拒绝，这不保证好感或成交。':' 先确认未勾选的边界；有一项不确定，就先调整请求。'));}
 const tableRegion=document.querySelector('.table-region');function updateTableFocus(){tableRegion.tabIndex=tableRegion.scrollWidth>tableRegion.clientWidth?0:-1;}updateTableFocus();window.addEventListener('resize',updateTableFocus);
 form.addEventListener('change',updateCheck);form.addEventListener('reset',()=>setTimeout(updateCheck,0));
-</script></body></html>
+</script>
+<!-- gallery:nav:start -->
+<style id="arg-gallery-bar-style">
+.arg-gallery-bar{box-sizing:border-box;width:100%;margin:32px 0 0;padding:14px 20px;border-top:1px solid rgba(128,128,128,.24);background:rgba(128,128,128,.07);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;font-size:13px;line-height:1.5;position:relative;z-index:200}
+.arg-gallery-bar-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
+.arg-gallery-bar-links{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.arg-gallery-bar a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px;opacity:.88}
+.arg-gallery-bar a:hover{opacity:1}
+.arg-gallery-bar a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.arg-gallery-bar-home{font-weight:600}
+.arg-gallery-bar-sep{opacity:.45}
+@media print{.arg-gallery-bar{display:none}}
+</style>
+<nav class="arg-gallery-bar" aria-label="AI Research Gallery 导航">
+  <div class="arg-gallery-bar-inner">
+    <div class="arg-gallery-bar-links">
+      <a class="arg-gallery-bar-home" href="../index.html">← 返回 AI Research Gallery 目录</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../index.html?cat=solo-business">分类：一人公司与商业模式</a>
+    </div>
+    <div class="arg-gallery-bar-links">
+      <a href="https://zturnsgo.com" target="_blank" rel="noopener noreferrer">zturnsgo.com</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="https://github.com/shengdabai/Agent-Toolforge" target="_blank" rel="noopener noreferrer">Agent-Toolforge</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../feed.xml">RSS</a>
+    </div>
+  </div>
+</nav>
+<!-- gallery:nav:end -->
+</body></html>

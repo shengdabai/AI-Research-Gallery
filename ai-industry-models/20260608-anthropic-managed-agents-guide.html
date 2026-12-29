@@ -4,7 +4,7 @@
   <meta name="description" content="Anthropic Managed Agents — 完整指南">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>20260608-1616-Anthropic Managed Agents — 完整指南</title>
+  <title>Anthropic Managed Agents — 完整指南</title>
 
   
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -12,11 +12,11 @@
   <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
   
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/base16/solarized-dark.min.css" id="hljs-theme" />
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/python.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/typescript.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/bash.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/base16/solarized-dark.min.css" integrity="sha384-xAOMWIFDjsMwim+nhPTvySn//mxqBQRxRtIyNbZ/uYLGKS7YZNlnhNmEIs0BW+hJ" crossorigin="anonymous" id="hljs-theme" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js" integrity="sha384-F/bZzf7p3Joyp5psL90p/p89AZJsndkSoGwRpXcZhleCWhd8SnRuoYo4d0yirjJp" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/python.min.js" integrity="sha384-FWJTgPmIGm1+zpNhubuHRC/ulS1UK7hAZ7qiUUmKD8yGfPcn5ZXYBd2qRgi6L8Tu" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/typescript.min.js" integrity="sha384-ORwtVEfrCZ0gzGacgmfv1wOtxcPIaVfHKwq8dKQjObRwx3qpKjsSg1ldTu1PEgXd" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/bash.min.js" integrity="sha384-OqfnIfpOmAlErKRs2a525ZcwLuZ8Z1x8hPdIwBcMtHkJBbHnpJ6wX5/LVzASHkD5" crossorigin="anonymous"></script>
 
   <style>
     /* ============================================================
@@ -1310,8 +1310,13 @@
       display: none;
       position: fixed;
       inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      padding: 0;
       background: rgba(20,20,19,0.5);
       z-index: 90;
+      cursor: pointer;
       backdrop-filter: blur(2px);
     }
 
@@ -1334,6 +1339,15 @@
       background: #3a3a38;
     }
   </style>
+  <!-- gallery:seo:start -->
+  <link rel="canonical" href="https://shengdabai.github.io/AI-Research-Gallery/ai-industry-models/20260608-anthropic-managed-agents-guide.html">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI Research Gallery">
+  <meta property="og:title" content="Anthropic Managed Agents — 完整指南">
+  <meta property="og:description" content="Anthropic Managed Agents — 完整指南">
+  <meta property="og:url" content="https://shengdabai.github.io/AI-Research-Gallery/ai-industry-models/20260608-anthropic-managed-agents-guide.html">
+  <!-- gallery:seo:end -->
 </head>
 <body>
 
@@ -1341,10 +1355,10 @@
   <div class="progress-bar" id="progressBar"></div>
 
   
-  <div class="sidebar-overlay" id="sidebarOverlay" onclick="closeSidebar()"></div>
+  <button type="button" class="sidebar-overlay" id="sidebarOverlay" aria-label="关闭侧边栏导航" onclick="closeSidebar()"></button>
 
   
-  <button class="sidebar-toggle" id="sidebarToggle" onclick="toggleSidebar()" aria-label="导航菜单">
+  <button type="button" class="sidebar-toggle" id="sidebarToggle" onclick="toggleSidebar()" aria-label="导航菜单" aria-expanded="false">
     <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
       <rect x="2" y="4" width="14" height="1.5" rx="0.75" fill="currentColor"/>
       <rect x="2" y="8.25" width="14" height="1.5" rx="0.75" fill="currentColor"/>
@@ -2425,19 +2439,19 @@ ant beta:sessions run \
             <div class="footer-col">
               <h4>官方资源</h4>
               <ul>
-                <li><a href="https://docs.anthropic.com/beta/managed-agents" target="_blank" rel="noopener">官方文档</a></li>
-                <li><a href="https://console.anthropic.com" target="_blank" rel="noopener">Anthropic Console</a></li>
-                <li><a href="https://github.com/anthropics/anthropic-sdk-python" target="_blank" rel="noopener">Python SDK</a></li>
-                <li><a href="https://github.com/anthropics/anthropic-sdk-typescript" target="_blank" rel="noopener">TypeScript SDK</a></li>
+                <li><a href="https://docs.anthropic.com/beta/managed-agents" target="_blank" rel="noopener noreferrer">官方文档</a></li>
+                <li><a href="https://console.anthropic.com" target="_blank" rel="noopener noreferrer">Anthropic Console</a></li>
+                <li><a href="https://github.com/anthropics/anthropic-sdk-python" target="_blank" rel="noopener noreferrer">Python SDK</a></li>
+                <li><a href="https://github.com/anthropics/anthropic-sdk-typescript" target="_blank" rel="noopener noreferrer">TypeScript SDK</a></li>
               </ul>
             </div>
             <div class="footer-col">
               <h4>相关话题</h4>
               <ul>
-                <li><a href="https://docs.anthropic.com/claude/reference/messages_post" target="_blank" rel="noopener">Messages API</a></li>
-                <li><a href="https://docs.anthropic.com/claude/docs/tool-use" target="_blank" rel="noopener">Tool Use</a></li>
+                <li><a href="https://docs.anthropic.com/claude/reference/messages_post" target="_blank" rel="noopener noreferrer">Messages API</a></li>
+                <li><a href="https://docs.anthropic.com/claude/docs/tool-use" target="_blank" rel="noopener noreferrer">Tool Use</a></li>
                 
-                <li><a href="https://docs.anthropic.com/claude/docs/models-overview" target="_blank" rel="noopener">模型列表</a></li>
+                <li><a href="https://docs.anthropic.com/claude/docs/models-overview" target="_blank" rel="noopener noreferrer">模型列表</a></li>
               </ul>
             </div>
           </div>
@@ -2445,7 +2459,7 @@ ant beta:sessions run \
             <div class="footer-bottom-text">
               本指南基于 Managed Agents Beta API（2026-04-01）编写。内容仅供参考，以官方文档为准。
             </div>
-            <a href="https://claude.ai" target="_blank" rel="noopener" class="built-badge">
+            <a href="https://claude.ai" target="_blank" rel="noopener noreferrer" class="built-badge">
               <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="6" stroke="currentColor" stroke-width="1.2"/><path d="M7 4v3.5l2 1.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
               Built with Claude
             </a>
@@ -2491,7 +2505,7 @@ ant beta:sessions run \
     // HIGHLIGHT.JS
     // ============================================================
     document.addEventListener('DOMContentLoaded', () => {
-      hljs.highlightAll();
+      if (typeof hljs !== 'undefined') hljs.highlightAll();
     });
 
     // ============================================================
@@ -2560,14 +2574,22 @@ ant beta:sessions run \
     function toggleSidebar() {
       const sidebar = document.getElementById('sidebar');
       const overlay = document.getElementById('sidebarOverlay');
-      sidebar.classList.toggle('open');
-      overlay.classList.toggle('open');
+      const toggle = document.getElementById('sidebarToggle');
+      const isOpen = sidebar.classList.toggle('open');
+      overlay.classList.toggle('open', isOpen);
+      if (toggle) toggle.setAttribute('aria-expanded', String(isOpen));
     }
 
     function closeSidebar() {
       document.getElementById('sidebar').classList.remove('open');
       document.getElementById('sidebarOverlay').classList.remove('open');
+      const toggle = document.getElementById('sidebarToggle');
+      if (toggle) toggle.setAttribute('aria-expanded', 'false');
     }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeSidebar();
+    });
 
     // Close sidebar when nav link clicked on mobile
     navLinks.forEach(link => {
@@ -2576,5 +2598,34 @@ ant beta:sessions run \
       });
     });
   </script>
+<!-- gallery:nav:start -->
+<style id="arg-gallery-bar-style">
+.arg-gallery-bar{box-sizing:border-box;width:100%;margin:32px 0 0;padding:14px 20px;border-top:1px solid rgba(128,128,128,.24);background:rgba(128,128,128,.07);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;font-size:13px;line-height:1.5;position:relative;z-index:200}
+.arg-gallery-bar-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
+.arg-gallery-bar-links{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.arg-gallery-bar a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px;opacity:.88}
+.arg-gallery-bar a:hover{opacity:1}
+.arg-gallery-bar a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.arg-gallery-bar-home{font-weight:600}
+.arg-gallery-bar-sep{opacity:.45}
+@media print{.arg-gallery-bar{display:none}}
+</style>
+<nav class="arg-gallery-bar" aria-label="AI Research Gallery 导航">
+  <div class="arg-gallery-bar-inner">
+    <div class="arg-gallery-bar-links">
+      <a class="arg-gallery-bar-home" href="../index.html">← 返回 AI Research Gallery 目录</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../index.html?cat=ai-industry-models">分类：AI 行业与模型研究</a>
+    </div>
+    <div class="arg-gallery-bar-links">
+      <a href="https://zturnsgo.com" target="_blank" rel="noopener noreferrer">zturnsgo.com</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="https://github.com/shengdabai/Agent-Toolforge" target="_blank" rel="noopener noreferrer">Agent-Toolforge</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../feed.xml">RSS</a>
+    </div>
+  </div>
+</nav>
+<!-- gallery:nav:end -->
 </body>
 </html>

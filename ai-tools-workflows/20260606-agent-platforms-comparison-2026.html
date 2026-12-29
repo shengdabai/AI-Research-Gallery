@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>20260606-1938-主流 Agent 平台全景对比 2026</title>
+  <title>主流 Agent 平台全景对比 2026</title>
   <style>
     :root {
       --paper: #f7f3e8;
@@ -46,7 +46,7 @@
 
     .mast {
       display: grid;
-      grid-template-columns: minmax(0, 1.1fr) minmax(280px, .9fr);
+      grid-template-columns: minmax(0, 1.1fr) minmax(min(100%, 280px), .9fr);
       gap: clamp(26px, 5vw, 64px);
       align-items: end;
       max-width: 1480px;
@@ -93,7 +93,7 @@
       top: 0;
       z-index: 20;
       display: grid;
-      grid-template-columns: minmax(240px, 1fr) repeat(4, minmax(130px, 180px));
+      grid-template-columns: minmax(min(100%, 240px), 1fr) repeat(4, minmax(130px, 180px));
       gap: 10px;
       padding: 14px;
       margin: 0 0 24px;
@@ -405,6 +405,16 @@
       canvas { min-height: 260px; }
     }
   </style>
+  <!-- gallery:seo:start -->
+  <link rel="canonical" href="https://shengdabai.github.io/AI-Research-Gallery/ai-tools-workflows/20260606-agent-platforms-comparison-2026.html">
+  <meta name="description" content="覆盖编程 Agent、通用助手、企业办公、自动化工作流、低代码 Bot 构建器和开源 Agent 框架。重点比较优势、短板、费用口径、中国可用性、团队落地场景与选型建议。">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI Research Gallery">
+  <meta property="og:title" content="主流 Agent 平台全景对比 2026">
+  <meta property="og:description" content="覆盖编程 Agent、通用助手、企业办公、自动化工作流、低代码 Bot 构建器和开源 Agent 框架。重点比较优势、短板、费用口径、中国可用性、团队落地场景与选型建议。">
+  <meta property="og:url" content="https://shengdabai.github.io/AI-Research-Gallery/ai-tools-workflows/20260606-agent-platforms-comparison-2026.html">
+  <!-- gallery:seo:end -->
 </head>
 <body>
   <div class="page">
@@ -1286,15 +1296,15 @@
             ${heat(averageScore(p))}
           </td>
           <td>
-            <a href="${p.url}" target="_blank" rel="noopener">官网</a><br>
-            <a href="${p.pricingUrl}" target="_blank" rel="noopener">价格/文档</a>
+            <a href="${p.url}" target="_blank" rel="noopener noreferrer">官网</a><br>
+            <a href="${p.pricingUrl}" target="_blank" rel="noopener noreferrer">价格/文档</a>
           </td>
         </tr>
       `).join("");
     }
 
     function renderSources() {
-      $("sources").innerHTML = sourceLinks.map(([label, url]) => `<a href="${url}" target="_blank" rel="noopener">${label}</a>`).join("");
+      $("sources").innerHTML = sourceLinks.map(([label, url]) => `<a href="${url}" target="_blank" rel="noopener noreferrer">${label}</a>`).join("");
       $("checklist").innerHTML = checklist.map(item => `<span class="pill">${item}</span>`).join("");
     }
 
@@ -1311,5 +1321,34 @@
     renderSources();
     render();
   </script>
+<!-- gallery:nav:start -->
+<style id="arg-gallery-bar-style">
+.arg-gallery-bar{box-sizing:border-box;width:100%;margin:32px 0 0;padding:14px 20px;border-top:1px solid rgba(128,128,128,.24);background:rgba(128,128,128,.07);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;font-size:13px;line-height:1.5;position:relative;z-index:200}
+.arg-gallery-bar-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
+.arg-gallery-bar-links{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.arg-gallery-bar a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px;opacity:.88}
+.arg-gallery-bar a:hover{opacity:1}
+.arg-gallery-bar a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.arg-gallery-bar-home{font-weight:600}
+.arg-gallery-bar-sep{opacity:.45}
+@media print{.arg-gallery-bar{display:none}}
+</style>
+<nav class="arg-gallery-bar" aria-label="AI Research Gallery 导航">
+  <div class="arg-gallery-bar-inner">
+    <div class="arg-gallery-bar-links">
+      <a class="arg-gallery-bar-home" href="../index.html">← 返回 AI Research Gallery 目录</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../index.html?cat=ai-tools-workflows">分类：AI 工具与工作流</a>
+    </div>
+    <div class="arg-gallery-bar-links">
+      <a href="https://zturnsgo.com" target="_blank" rel="noopener noreferrer">zturnsgo.com</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="https://github.com/shengdabai/Agent-Toolforge" target="_blank" rel="noopener noreferrer">Agent-Toolforge</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../feed.xml">RSS</a>
+    </div>
+  </div>
+</nav>
+<!-- gallery:nav:end -->
 </body>
 </html>

@@ -8,7 +8,18 @@
 /* RESPONSIVE: named breakpoint tokens above */
 @media(max-width:760px){header,main,footer{padding:var(--space-4)}.hero{padding-top:var(--space-6)}.grid,.two{grid-template-columns:1fr}.timeline li{grid-template-columns:1fr;gap:var(--space-2)}h2{font-size:var(--text-large)}.ledger,.ledger tbody,.ledger tr,.ledger td{display:block;width:100%}.ledger thead{display:none}.ledger tr{padding:var(--space-3) 0;border-bottom:var(--border) solid var(--line)}.ledger td{border:0;padding:var(--space-1) 0}.ledger td:first-child{font-weight:var(--weight-heavy)}.bar-row{grid-template-columns:1fr}.nav-inner{padding-inline:var(--space-4)}}
 @media(max-width:420px){.controls{grid-template-columns:1fr}th,td{padding:var(--space-2)}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style></head><body>
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style>
+  <!-- gallery:seo:start -->
+  <link rel="canonical" href="https://shengdabai.github.io/AI-Research-Gallery/ai-industry-models/20261004-spacex-business-system-study.html">
+  <meta name="description" content="BUSINESS SYSTEMS / EVIDENCE REVIEW · 2026.10.04">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI Research Gallery">
+  <meta property="og:title" content="SpaceX 商业系统：成本、现金流与远期选择">
+  <meta property="og:description" content="BUSINESS SYSTEMS / EVIDENCE REVIEW · 2026.10.04">
+  <meta property="og:url" content="https://shengdabai.github.io/AI-Research-Gallery/ai-industry-models/20261004-spacex-business-system-study.html">
+  <!-- gallery:seo:end -->
+</head><body>
 <a class="skip" href="#main">跳到正文</a>
 <header class="hero"><p class="eyebrow">BUSINESS SYSTEMS / EVIDENCE REVIEW · 2026.10.04</p><h1>SpaceX 的商业系统<br><span>成本、现金流与远期选择</span></h1><p class="lead">最值得学的，是把难复制的能力变成付费产品，再用经营成果投资下一阶段。最需要修正的，是把领先当垄断、把利润当现金、把愿景当已实现价值。</p><p class="small">基于所给材料的事实核验与商业推演 · 面向创业者、创作者与小团队 · 不构成证券估值或投资建议</p></header>
 <nav aria-label="报告导航"><div class="nav-inner"><a href="#verdict">判断</a><a href="#system">商业闭环</a><a href="#finance">财务</a><a href="#roadmap">路线图</a><a href="#orbit">太空算力</a><a href="#ledger">逐条核验</a><a href="#action">如何迁移</a><a href="#sources">来源与审核</a></div></nav>
@@ -39,4 +50,34 @@ const formatter=new Intl.NumberFormat('zh-CN',{maximumFractionDigits:0});
 function economics(){const price=Number($('price').value),mass=Number($('mass').value),life=Number($('life').value),util=Number($('util').value);$('priceOut').textContent=formatter.format(price);if(!(mass>=1&&mass<=1000&&life>=1&&life<=20&&util>=1&&util<=100)){$('cost').textContent='请输入范围内数值';$('costText').textContent='质量 1–1000 吨，寿命 1–20 年，利用率 1–100%。';return}const launch=mass*1000*price;const energy=1000*8760*life*util/100;$('cost').textContent='$'+(launch/energy).toFixed(3)+' / kWh';$('costText').textContent='一次运费 '+formatter.format(launch/10000)+' 万美元；全寿命有效 IT 电量 '+formatter.format(energy/10000)+' 万 kWh。';}
 function thermal(){const T=Number($('temp').value);$('tempOut').textContent=T+' K';const area=1e6/(.9*5.670374419e-8*T**4);$('area').textContent='约 '+formatter.format(area)+' m²';}
 ['price','mass','life','util'].forEach(id=>$(id).addEventListener('input',economics));$('temp').addEventListener('input',thermal);economics();thermal();
-document.querySelectorAll('[data-filter]').forEach(button=>button.addEventListener('click',()=>{const filter=button.dataset.filter;document.querySelectorAll('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));let shown=0;document.querySelectorAll('.ledger tbody tr').forEach(row=>{row.hidden=filter!=='all'&&row.dataset.kind!==filter;if(!row.hidden)shown++});$('filterInfo').textContent='显示 '+shown+' 项';}));</script></body></html>
+document.querySelectorAll('[data-filter]').forEach(button=>button.addEventListener('click',()=>{const filter=button.dataset.filter;document.querySelectorAll('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));let shown=0;document.querySelectorAll('.ledger tbody tr').forEach(row=>{row.hidden=filter!=='all'&&row.dataset.kind!==filter;if(!row.hidden)shown++});$('filterInfo').textContent='显示 '+shown+' 项';}));</script>
+<!-- gallery:nav:start -->
+<style id="arg-gallery-bar-style">
+.arg-gallery-bar{box-sizing:border-box;width:100%;margin:32px 0 0;padding:14px 20px;border-top:1px solid rgba(128,128,128,.24);background:rgba(128,128,128,.07);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;font-size:13px;line-height:1.5;position:relative;z-index:200}
+.arg-gallery-bar-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
+.arg-gallery-bar-links{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.arg-gallery-bar a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px;opacity:.88}
+.arg-gallery-bar a:hover{opacity:1}
+.arg-gallery-bar a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.arg-gallery-bar-home{font-weight:600}
+.arg-gallery-bar-sep{opacity:.45}
+@media print{.arg-gallery-bar{display:none}}
+</style>
+<nav class="arg-gallery-bar" aria-label="AI Research Gallery 导航">
+  <div class="arg-gallery-bar-inner">
+    <div class="arg-gallery-bar-links">
+      <a class="arg-gallery-bar-home" href="../index.html">← 返回 AI Research Gallery 目录</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../index.html?cat=ai-industry-models">分类：AI 行业与模型研究</a>
+    </div>
+    <div class="arg-gallery-bar-links">
+      <a href="https://zturnsgo.com" target="_blank" rel="noopener noreferrer">zturnsgo.com</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="https://github.com/shengdabai/Agent-Toolforge" target="_blank" rel="noopener noreferrer">Agent-Toolforge</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../feed.xml">RSS</a>
+    </div>
+  </div>
+</nav>
+<!-- gallery:nav:end -->
+</body></html>

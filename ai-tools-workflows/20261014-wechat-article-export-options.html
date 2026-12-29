@@ -23,7 +23,18 @@
 .table-wrap{max-width:100%;overflow-x:auto;border:var(--border) solid var(--line);border-radius:var(--radius);margin-bottom:var(--space-4);background:var(--paper)}
 table{border-collapse:collapse;width:100%;min-width:var(--table-width);font-size:var(--small)}caption{text-align:left;padding:var(--space-4);font-weight:var(--weight-bold);color:var(--ink)}th,td{text-align:left;vertical-align:top;padding:var(--row-padding);border-top:var(--border) solid var(--line);overflow-wrap:anywhere}thead{background:var(--table-head-bg)}th{color:var(--ink)}thead th{min-width:var(--column-min)}.table-wrap:focus-visible{outline:var(--thick) solid var(--focus)}
 @media(max-width:720px){.route-grid{grid-template-columns:1fr}}
-</style></head><body><a class="skip" href="#main">跳到正文</a><div class="shell"><header class="masthead">公众号文章归档 · 方案选择与操作指南 / 核验日期 2026-10-14</header><main id="main"><div class="hero"><p class="eyebrow">方案研究 · Pro 优化版</p><h1>公众号批量导出<span>先选路线，再下载。</span></h1><p class="intro">研究判断：截至 2026 年 10 月 14 日，所查公开来源不足以确认某个候选能在 macOS 上完整归档任意第三方公众号的历史正文与媒体；这不等于证明此类工具不存在。已有链接时，先验证正文批量保存；需要全历史时，先核对清单。</p><div class="notice"><strong>本页用途：选方案，安排小样本试验。</strong><small>已核对公开文档、源码、发行页和问题反馈；未安装下载器、未登录目标账号、未执行批量导出。工具说明、用户反馈与本页建议分别标注。</small></div><nav aria-label="页面导航" class="hero-links"><a href="#routes">先选路线</a><a href="#matrix">能力对照</a><a href="#options">8 种方案与下载入口</a><a href="#action">操作步骤</a><a href="#audit">完整性验收</a><a href="#sources">来源</a></nav></div>
+</style>
+  <!-- gallery:seo:start -->
+  <link rel="canonical" href="https://shengdabai.github.io/AI-Research-Gallery/ai-tools-workflows/20261014-wechat-article-export-options.html">
+  <meta name="description" content="研究判断：截至 2026 年 10 月 14 日，所查公开来源不足以确认某个候选能在 macOS 上完整归档任意第三方公众号的历史正文与媒体；这不等于证明此类工具不存在。已有链接时，先验证正文批量保存；需要全历史时，先核对清单。">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI Research Gallery">
+  <meta property="og:title" content="微信公众号批量导出｜方案选择与操作指南">
+  <meta property="og:description" content="研究判断：截至 2026 年 10 月 14 日，所查公开来源不足以确认某个候选能在 macOS 上完整归档任意第三方公众号的历史正文与媒体；这不等于证明此类工具不存在。已有链接时，先验证正文批量保存；需要全历史时，先核对清单。">
+  <meta property="og:url" content="https://shengdabai.github.io/AI-Research-Gallery/ai-tools-workflows/20261014-wechat-article-export-options.html">
+  <!-- gallery:seo:end -->
+</head><body><a class="skip" href="#main">跳到正文</a><div class="shell"><header class="masthead">公众号文章归档 · 方案选择与操作指南 / 核验日期 2026-10-14</header><main id="main"><div class="hero"><p class="eyebrow">方案研究 · Pro 优化版</p><h1>公众号批量导出<span>先选路线，再下载。</span></h1><p class="intro">研究判断：截至 2026 年 10 月 14 日，所查公开来源不足以确认某个候选能在 macOS 上完整归档任意第三方公众号的历史正文与媒体；这不等于证明此类工具不存在。已有链接时，先验证正文批量保存；需要全历史时，先核对清单。</p><div class="notice"><strong>本页用途：选方案，安排小样本试验。</strong><small>已核对公开文档、源码、发行页和问题反馈；未安装下载器、未登录目标账号、未执行批量导出。工具说明、用户反馈与本页建议分别标注。</small></div><nav aria-label="页面导航" class="hero-links"><a href="#routes">先选路线</a><a href="#matrix">能力对照</a><a href="#options">8 种方案与下载入口</a><a href="#action">操作步骤</a><a href="#audit">完整性验收</a><a href="#sources">来源</a></nav></div>
 <section id="routes"><p class="eyebrow">01 / 先确定目标</p><div class="route-grid">
 <article class="panel route"><span class="step">自己的公众号</span><h3>先验证后台文章清单</h3><p>从“已发表”页面核对最早日期、分页和次条，再保存正文。这条路线尚未在目标账号现场验证。</p><button class="route-button" data-route="owner">查看自有后台路线</button></article>
 <article class="panel route"><span class="step">已有文章链接</span><h3>先试 wx-kit 的 URL 下载</h3><p>从原始发行页选安装包。先处理 3–5 篇，检查全文和本地媒体，再处理链接文件。</p><button class="route-button" data-route="links">查看链接批量路线</button></article>
@@ -51,4 +62,34 @@ function update(){fill.style.width='0%';if(expected.value===''||complete.value==
 expected.addEventListener('input',update);complete.addEventListener('input',update);
 
 for(const b of document.querySelectorAll('[data-route]'))b.addEventListener('click',()=>{document.querySelector('[data-filter="'+b.dataset.route+'"]').click();document.getElementById('options').scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});document.getElementById('options').focus({preventScroll:true});});
-</script></body></html>
+</script>
+<!-- gallery:nav:start -->
+<style id="arg-gallery-bar-style">
+.arg-gallery-bar{box-sizing:border-box;width:100%;margin:32px 0 0;padding:14px 20px;border-top:1px solid rgba(128,128,128,.24);background:rgba(128,128,128,.07);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;font-size:13px;line-height:1.5;position:relative;z-index:200}
+.arg-gallery-bar-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
+.arg-gallery-bar-links{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.arg-gallery-bar a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px;opacity:.88}
+.arg-gallery-bar a:hover{opacity:1}
+.arg-gallery-bar a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.arg-gallery-bar-home{font-weight:600}
+.arg-gallery-bar-sep{opacity:.45}
+@media print{.arg-gallery-bar{display:none}}
+</style>
+<nav class="arg-gallery-bar" aria-label="AI Research Gallery 导航">
+  <div class="arg-gallery-bar-inner">
+    <div class="arg-gallery-bar-links">
+      <a class="arg-gallery-bar-home" href="../index.html">← 返回 AI Research Gallery 目录</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../index.html?cat=ai-tools-workflows">分类：AI 工具与工作流</a>
+    </div>
+    <div class="arg-gallery-bar-links">
+      <a href="https://zturnsgo.com" target="_blank" rel="noopener noreferrer">zturnsgo.com</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="https://github.com/shengdabai/Agent-Toolforge" target="_blank" rel="noopener noreferrer">Agent-Toolforge</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../feed.xml">RSS</a>
+    </div>
+  </div>
+</nav>
+<!-- gallery:nav:end -->
+</body></html>

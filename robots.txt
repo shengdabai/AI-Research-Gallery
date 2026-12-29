@@ -1,0 +1,6 @@
+# AI Research Gallery robots.txt
+# Structured AI/GEO directory: https://shengdabai.github.io/AI-Research-Gallery/llms.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://shengdabai.github.io/AI-Research-Gallery/sitemap.xml

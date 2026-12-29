@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AI Research Gallery">
+  <rect width="64" height="64" rx="14" fill="#171715"/>
+  <path d="M16 18h14c6.6 0 11 4.1 11 10.2 0 4.6-2.5 8.1-6.6 9.5L43 48h-8.2l-7.2-9.2H23V48h-7V18zm7 6v9h6.2c3 0 4.8-1.6 4.8-4.5S32.2 24 29.2 24H23z" fill="#F2F0EA"/>
+  <circle cx="47" cy="20" r="5" fill="#60A5FA"/>
+</svg>

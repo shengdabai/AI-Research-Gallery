@@ -10,7 +10,18 @@ header{padding-block:var(--s6)}.masthead{display:flex;justify-content:space-betw
 /* RESPONSIVE: compact breakpoint token=760px (media query cannot use custom properties). */
 @media(max-width:760px){main,header,footer{padding-inline:var(--s4)}header{padding-block:var(--s5)}section{padding-block:var(--s6)}.masthead{flex-direction:column;margin-bottom:var(--s5)}.hero-bottom,.grid2,.head,.claim,.timeline li,.theme{grid-template-columns:1fr;gap:var(--s3)}.hero-aside{margin-top:var(--s3)}.grid3,.eco{grid-template-columns:1fr}.stats{gap:var(--s4)}.stat strong{font-size:var(--text-xl);white-space:nowrap}.lab,.panel{padding:var(--s4)}.controls,.results{grid-template-columns:1fr}.results{gap:var(--s4)}.bar-row{grid-template-columns:1fr;gap:var(--s1)}.hero-bottom{gap:var(--s4)}.theme h3{color:var(--accent)}}
 @media print{button,.filter,.controls,.presets{display:none}section{break-inside:auto}body{background:var(--surface)}a{color:inherit}.lab{background:var(--surface);color:var(--ink)}.lab h3,.lab .note,.results span,.results b{color:var(--ink)}}
-</style></head><body>
+</style>
+  <!-- gallery:seo:start -->
+  <link rel="canonical" href="https://shengdabai.github.io/AI-Research-Gallery/ai-industry-models/20261017-masayoshi-son-ai-bet.html">
+  <meta name="description" content="MASAYOSHI SON / AI CONVICTION">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AI Research Gallery">
+  <meta property="og:title" content="孙正义的 AI 重注｜愿景、融资与回报">
+  <meta property="og:description" content="MASAYOSHI SON / AI CONVICTION">
+  <meta property="og:url" content="https://shengdabai.github.io/AI-Research-Gallery/ai-industry-models/20261017-masayoshi-son-ai-bet.html">
+  <!-- gallery:seo:end -->
+</head><body>
 <a class="skip" href="#main">跳到正文</a>
 <header><div class="masthead"><b>资本 × 技术 / 研究札记 01</b><span class="meta">核验截止 2026.10.17 · 约 12 分钟</span></div><p class="eyebrow">MASAYOSHI SON / AI CONVICTION</p><h1>孙正义的 AI 重注<span class="hero-line">愿景与回报，<br>需要分别检验。</span></h1><div class="hero-bottom"><div><p class="lede">他在押注 AI 成为通用生产能力，也在押注软银能控制关键资产、承担等待成本，并把技术变化变成股东收益。</p><p class="note">基于所供中文原稿，核对 Blackstone 原访谈、软银公告与融资文件。本文区分官方披露、本人观点、媒体报道和分析推断；不把个人信念换算成胜率。</p></div><aside class="hero-aside"><strong>最需要更新的一点</strong><p>截至 10 月 1 日，3 月那笔过桥额度下的借款已全部偿清。风险分析应转向新的融资结构，不能继续把 400 亿美元当作当前余额。<a class="ref" href="#s2">[2]</a></p></aside></div><div class="stats grid3"><div class="stat"><strong>646 亿美元</strong><p>软银披露的累计 OpenAI 投资<br><a class="ref" href="#s2">[2] 2026-10-01</a></p></div><div class="stat"><strong>约 13%</strong><p>披露的 OpenAI 权益比例<br><a class="ref" href="#s2">[2] 非单轮估值倒推</a></p></div><div class="stat"><strong>0</strong><p>上述过桥额度的剩余借款<br><a class="ref" href="#s2">[2] 不代表集团无债务</a></p></div></div><nav aria-label="报告导航"><a href="#claims">原稿校正</a><a href="#funding">资金时间线</a><a href="#ecosystem">生态与风险</a><a href="#belief">五个主题</a><a href="#scenario">情景工具</a><a href="#watch">如何判断输赢</a><a href="#practice">个人行动</a><a href="#sources">来源与验收</a></nav></header>
 <main id="main">
@@ -32,4 +43,34 @@ const presets={reference:[1,20,50,10,5],pressure:[.5,30,70,12,7],expansion:[2,10
 function update(){const [v,d,f,r,t]=ids.map(id=>Number(el(id).value));const C=646,D=C*f/100,E=C-D,I=D*r/100*t,p=.13*(1-d/100),X=v*10000*p,net=X-C-I,be=(C+I)/p/10000;ids.forEach((id,i)=>{const text=i===0?v.toFixed(2)+' 万亿美元':i===4?t+' 年':[d,f,r][i-1]+'%';el(id+'-out').value=i===0?v.toFixed(2):text;el(id).setAttribute('aria-valuetext',text)});el('stake').textContent=X.toFixed(1);el('net').textContent=(net>=0?'+':'−')+Math.abs(net).toFixed(1);el('breakeven').textContent=be.toFixed(2);el('scenario-detail').textContent='有效持股 '+(p*100).toFixed(2)+'%；假设债务本金 '+D.toFixed(1)+' 亿；自有资金 '+E.toFixed(1)+' 亿；累计单利 '+I.toFixed(1)+' 亿美元。';const max=Math.max(X,C+I);el('stake-bar').style.width=(X/max*100)+'%';el('cost-bar').style.width=((C+I)/max*100)+'%'}
 function apply(name){ids.forEach((id,i)=>el(id).value=presets[name][i]);for(const b of document.querySelectorAll('[data-preset]'))b.setAttribute('aria-pressed',String(b.dataset.preset===name));update();el('scenario-announcement').textContent='假设已更新：差额 '+el('net').textContent+' 亿美元；金额持平所需股权价值 '+el('breakeven').textContent+' 万亿美元。'}
 for(const id of ids)el(id).addEventListener('change',()=>{el('scenario-announcement').textContent='假设已更新：差额 '+el('net').textContent+' 亿美元；金额持平所需股权价值 '+el('breakeven').textContent+' 万亿美元。'});for(const id of ids)el(id).addEventListener('input',()=>{for(const b of document.querySelectorAll('[data-preset]'))b.setAttribute('aria-pressed','false');update()});for(const b of document.querySelectorAll('[data-preset]'))b.addEventListener('click',()=>apply(b.dataset.preset));el('reset').addEventListener('click',()=>apply('reference'));update();
-</script></body></html>
+</script>
+<!-- gallery:nav:start -->
+<style id="arg-gallery-bar-style">
+.arg-gallery-bar{box-sizing:border-box;width:100%;margin:32px 0 0;padding:14px 20px;border-top:1px solid rgba(128,128,128,.24);background:rgba(128,128,128,.07);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;font-size:13px;line-height:1.5;position:relative;z-index:200}
+.arg-gallery-bar-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap}
+.arg-gallery-bar-links{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.arg-gallery-bar a{color:inherit;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px;opacity:.88}
+.arg-gallery-bar a:hover{opacity:1}
+.arg-gallery-bar a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.arg-gallery-bar-home{font-weight:600}
+.arg-gallery-bar-sep{opacity:.45}
+@media print{.arg-gallery-bar{display:none}}
+</style>
+<nav class="arg-gallery-bar" aria-label="AI Research Gallery 导航">
+  <div class="arg-gallery-bar-inner">
+    <div class="arg-gallery-bar-links">
+      <a class="arg-gallery-bar-home" href="../index.html">← 返回 AI Research Gallery 目录</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../index.html?cat=ai-industry-models">分类：AI 行业与模型研究</a>
+    </div>
+    <div class="arg-gallery-bar-links">
+      <a href="https://zturnsgo.com" target="_blank" rel="noopener noreferrer">zturnsgo.com</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="https://github.com/shengdabai/Agent-Toolforge" target="_blank" rel="noopener noreferrer">Agent-Toolforge</a>
+      <span class="arg-gallery-bar-sep" aria-hidden="true">·</span>
+      <a href="../feed.xml">RSS</a>
+    </div>
+  </div>
+</nav>
+<!-- gallery:nav:end -->
+</body></html>

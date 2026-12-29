@@ -570,9 +570,17 @@
     if (els.searchInput) {
       els.searchInput.addEventListener('compositionstart', function () {
         state.isComposing = true;
+        if (state.searchTimer) {
+          window.clearTimeout(state.searchTimer);
+          state.searchTimer = null;
+        }
       });
       els.searchInput.addEventListener('compositionend', function () {
         state.isComposing = false;
+        if (state.searchTimer) {
+          window.clearTimeout(state.searchTimer);
+          state.searchTimer = null;
+        }
         state.q = els.searchInput.value.trim();
         state.visibleLimit = PAGE_SIZE;
         renderAll();
@@ -581,6 +589,8 @@
         if (state.isComposing) return;
         if (state.searchTimer) window.clearTimeout(state.searchTimer);
         state.searchTimer = window.setTimeout(function () {
+          state.searchTimer = null;
+          if (state.isComposing) return;
           state.q = els.searchInput.value.trim();
           state.visibleLimit = PAGE_SIZE;
           renderAll();

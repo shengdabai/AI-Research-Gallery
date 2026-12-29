@@ -28,7 +28,8 @@ ROOT = Path(__file__).resolve().parent.parent
 META_PATH = ROOT / "data" / "curated_meta.json"
 
 REPO_NAME = "AI-Research-Gallery"
-PAGES_BASE = "https://shengdabai.github.io/AI-Research-Gallery"
+PAGES_SUBPATH = f"/{REPO_NAME}"
+PAGES_BASE = f"https://shengdabai.github.io{PAGES_SUBPATH}"
 REPO_URL = "https://github.com/shengdabai/AI-Research-Gallery"
 TOOLFORGE_URL = "https://github.com/shengdabai/Agent-Toolforge"
 SITE_URL = "https://zturnsgo.com"
@@ -634,19 +635,19 @@ def render_404_html() -> str:
   <meta http-equiv="Content-Security-Policy" content="{CSP_POLICY}">
   <title>404 — 页面未找到 | {SITE_TITLE}</title>
   <meta name="description" content="请求的 AI Research Gallery 研究页面不存在，请返回主目录检索。">
-  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
-  <script src="./assets/theme-init.js"></script>
-  <link rel="stylesheet" href="./assets/gallery.css">
+  <link rel="icon" type="image/svg+xml" href="{PAGES_SUBPATH}/assets/favicon.svg">
+  <script src="{PAGES_SUBPATH}/assets/theme-init.js"></script>
+  <link rel="stylesheet" href="{PAGES_SUBPATH}/assets/gallery.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="./index.html">
-        <img class="brand-icon" src="./assets/favicon.svg" alt="" width="28" height="28">
+      <a class="brand" href="{PAGES_SUBPATH}/">
+        <img class="brand-icon" src="{PAGES_SUBPATH}/assets/favicon.svg" alt="" width="28" height="28">
         <span class="brand-name">{SITE_TITLE}</span>
       </a>
       <nav class="header-nav" aria-label="快捷导航">
-        <a class="nav-link" href="./index.html">研究目录</a>
+        <a class="nav-link" href="{PAGES_SUBPATH}/">研究目录</a>
         <a class="nav-link" href="{SITE_URL}" target="_blank" rel="noopener noreferrer">zturnsgo.com</a>
         <a class="nav-link" href="{TOOLFORGE_URL}" target="_blank" rel="noopener noreferrer">Agent-Toolforge</a>
       </nav>
@@ -656,10 +657,10 @@ def render_404_html() -> str:
   <main class="container notfound-main">
     <p class="notfound-code">404</p>
     <h1 class="notfound-title">未找到该研究页面</h1>
-    <p class="notfound-desc">链接可能已调整或拼写有误（GitHub Pages 路径区分大小写，请确认路径为 /AI-Research-Gallery/）。</p>
+    <p class="notfound-desc">链接可能已调整或拼写有误（GitHub Pages 路径区分大小写，请确认路径为 {PAGES_SUBPATH}/）。</p>
     <div class="notfound-actions">
-      <a class="btn btn-primary" href="{PAGES_BASE}/">返回在线首页</a>
-      <a class="btn" href="./index.html">本地目录首页</a>
+      <a class="btn btn-primary" href="{PAGES_SUBPATH}/">返回研究目录</a>
+      <a class="btn" href="{PAGES_BASE}/">在线首页</a>
       <a class="btn" href="{SITE_URL}" target="_blank" rel="noopener noreferrer">访问 zturnsgo.com</a>
     </div>
   </main>

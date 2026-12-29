@@ -57,6 +57,19 @@ class TestGalleryIntegrity(unittest.TestCase):
         self.assertIn("compositionstart", js)
         self.assertIn("isComposing", js)
         self.assertIn("AbortController", js)
+        # Regression: compositionstart cancels queued searchTimer and setTimeout re-checks isComposing
+        comp_m = re.search(
+            r"addEventListener\(\s*'compositionstart'([\s\S]*?)addEventListener\(\s*'compositionend'",
+            js,
+        )
+        self.assertIsNotNone(comp_m)
+        self.assertIn("clearTimeout(state.searchTimer)", comp_m.group(1))
+        timer_m = re.search(
+            r"state\.searchTimer\s*=\s*window\.setTimeout\(function\s*\(\)\s*\{([\s\S]*?)\},\s*\d+\)",
+            js,
+        )
+        self.assertIsNotNone(timer_m)
+        self.assertIn("if (state.isComposing) return;", timer_m.group(1))
 
     def test_readme_1_to_1_with_essays(self) -> None:
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
@@ -98,7 +111,16 @@ class TestGalleryIntegrity(unittest.TestCase):
         self.assertIn("https://zturnsgo.com", funding)
         p404 = (ROOT / "404.html").read_text(encoding="utf-8")
         self.assertIn(PAGES_BASE, p404)
-        self.assertIn("./assets/theme-init.js", p404)
+        self.assertIn("/AI-Research-Gallery/assets/theme-init.js", p404)
+        self.assertIn("/AI-Research-Gallery/assets/gallery.css", p404)
+        self.assertIn("/AI-Research-Gallery/assets/favicon.svg", p404)
+        self.assertIn('href="/AI-Research-Gallery/"', p404)
+        # Regression: nested 404 paths must never rely on relative ./ asset or home links
+        rel_links = re.findall(r'(?:href|src)=["\']\./[^"\']*["\']', p404, re.I)
+        self.assertEqual(rel_links, [], f"404.html contains broken relative links for nested URLs: {rel_links}")
+        pos_theme = p404.find("/AI-Research-Gallery/assets/theme-init.js")
+        pos_css = p404.find("/AI-Research-Gallery/assets/gallery.css")
+        self.assertGreater(pos_css, pos_theme, "404.html must load theme-init.js before gallery.css")
 
     def test_canonical_url_case_consistency(self) -> None:
         lower_re = re.compile(r"shengdabai\.(?:github\.io|github\.com)/ai-research-gallery|github\.com/shengdabai/ai-research-gallery")
